@@ -1,0 +1,901 @@
+image,file,true_class,model,condition,predicted,confidence,true_class_prob,correct
+1,val/n01629819/val_9998.JPEG,European fire salamander,baseline,clean,European fire salamander,0.9999,0.9999,1
+1,val/n01629819/val_9998.JPEG,European fire salamander,baseline,gaussian,European fire salamander,0.4878,0.4878,1
+1,val/n01629819/val_9998.JPEG,European fire salamander,baseline,fgsm,confectionery,0.8834,0.0002,0
+1,val/n01629819/val_9998.JPEG,European fire salamander,baseline,pgd,confectionery,1.0,0.0,0
+1,val/n01629819/val_9998.JPEG,European fire salamander,baseline,pgd_denoise,spiny lobster,0.6441,0.0357,0
+1,val/n01629819/val_9998.JPEG,European fire salamander,noise_augmented,clean,European fire salamander,0.9987,0.9987,1
+1,val/n01629819/val_9998.JPEG,European fire salamander,noise_augmented,gaussian,European fire salamander,0.261,0.261,1
+1,val/n01629819/val_9998.JPEG,European fire salamander,noise_augmented,fgsm,cannon,0.3036,0.0001,0
+1,val/n01629819/val_9998.JPEG,European fire salamander,noise_augmented,pgd,cannon,1.0,0.0,0
+1,val/n01629819/val_9998.JPEG,European fire salamander,noise_augmented,pgd_denoise,European fire salamander,0.3367,0.3367,1
+1,val/n01629819/val_9998.JPEG,European fire salamander,adversarial,clean,European fire salamander,0.1823,0.1823,1
+1,val/n01629819/val_9998.JPEG,European fire salamander,adversarial,gaussian,European fire salamander,0.1645,0.1645,1
+1,val/n01629819/val_9998.JPEG,European fire salamander,adversarial,fgsm,spiny lobster,0.1505,0.0266,0
+1,val/n01629819/val_9998.JPEG,European fire salamander,adversarial,pgd,spiny lobster,0.1578,0.0155,0
+1,val/n01629819/val_9998.JPEG,European fire salamander,adversarial,pgd_denoise,butcher shop,0.1547,0.017,0
+2,val/n01768244/val_3321.JPEG,trilobite,baseline,clean,trilobite,0.8071,0.8071,1
+2,val/n01768244/val_3321.JPEG,trilobite,baseline,gaussian,trilobite,0.6726,0.6726,1
+2,val/n01768244/val_3321.JPEG,trilobite,baseline,fgsm,apron,0.5024,0.0,0
+2,val/n01768244/val_3321.JPEG,trilobite,baseline,pgd,centipede,1.0,0.0,0
+2,val/n01768244/val_3321.JPEG,trilobite,baseline,pgd_denoise,trilobite,0.8489,0.8489,1
+2,val/n01768244/val_3321.JPEG,trilobite,noise_augmented,clean,trilobite,0.8908,0.8908,1
+2,val/n01768244/val_3321.JPEG,trilobite,noise_augmented,gaussian,trilobite,0.4459,0.4459,1
+2,val/n01768244/val_3321.JPEG,trilobite,noise_augmented,fgsm,centipede,0.9994,0.0,0
+2,val/n01768244/val_3321.JPEG,trilobite,noise_augmented,pgd,centipede,1.0,0.0,0
+2,val/n01768244/val_3321.JPEG,trilobite,noise_augmented,pgd_denoise,centipede,0.9999,0.0001,0
+2,val/n01768244/val_3321.JPEG,trilobite,adversarial,clean,trilobite,0.8461,0.8461,1
+2,val/n01768244/val_3321.JPEG,trilobite,adversarial,gaussian,trilobite,0.8179,0.8179,1
+2,val/n01768244/val_3321.JPEG,trilobite,adversarial,fgsm,vestment,0.4781,0.059,0
+2,val/n01768244/val_3321.JPEG,trilobite,adversarial,pgd,vestment,0.6567,0.014,0
+2,val/n01768244/val_3321.JPEG,trilobite,adversarial,pgd_denoise,vestment,0.3572,0.0347,0
+3,val/n01770393/val_1711.JPEG,scorpion,baseline,clean,cockroach,0.4593,0.4261,0
+3,val/n01770393/val_1711.JPEG,scorpion,baseline,gaussian,scorpion,0.5856,0.5856,1
+3,val/n01770393/val_1711.JPEG,scorpion,baseline,fgsm,cockroach,0.997,0.0012,0
+3,val/n01770393/val_1711.JPEG,scorpion,baseline,pgd,cockroach,1.0,0.0,0
+3,val/n01770393/val_1711.JPEG,scorpion,baseline,pgd_denoise,cockroach,0.9997,0.0,0
+3,val/n01770393/val_1711.JPEG,scorpion,noise_augmented,clean,scorpion,0.9011,0.9011,1
+3,val/n01770393/val_1711.JPEG,scorpion,noise_augmented,gaussian,scorpion,0.8008,0.8008,1
+3,val/n01770393/val_1711.JPEG,scorpion,noise_augmented,fgsm,cockroach,0.9816,0.0004,0
+3,val/n01770393/val_1711.JPEG,scorpion,noise_augmented,pgd,cockroach,1.0,0.0,0
+3,val/n01770393/val_1711.JPEG,scorpion,noise_augmented,pgd_denoise,cockroach,1.0,0.0,0
+3,val/n01770393/val_1711.JPEG,scorpion,adversarial,clean,scorpion,0.464,0.464,1
+3,val/n01770393/val_1711.JPEG,scorpion,adversarial,gaussian,scorpion,0.591,0.591,1
+3,val/n01770393/val_1711.JPEG,scorpion,adversarial,fgsm,centipede,0.3897,0.048,0
+3,val/n01770393/val_1711.JPEG,scorpion,adversarial,pgd,centipede,0.5674,0.0112,0
+3,val/n01770393/val_1711.JPEG,scorpion,adversarial,pgd_denoise,centipede,0.4816,0.0103,0
+4,val/n01774384/val_4073.JPEG,black widow,baseline,clean,tarantula,0.9134,0.012,0
+4,val/n01774384/val_4073.JPEG,black widow,baseline,gaussian,tarantula,0.3912,0.0144,0
+4,val/n01774384/val_4073.JPEG,black widow,baseline,fgsm,tarantula,1.0,0.0,0
+4,val/n01774384/val_4073.JPEG,black widow,baseline,pgd,tarantula,1.0,0.0,0
+4,val/n01774384/val_4073.JPEG,black widow,baseline,pgd_denoise,tarantula,1.0,0.0,0
+4,val/n01774384/val_4073.JPEG,black widow,noise_augmented,clean,tarantula,0.4558,0.0339,0
+4,val/n01774384/val_4073.JPEG,black widow,noise_augmented,gaussian,tarantula,0.9396,0.0083,0
+4,val/n01774384/val_4073.JPEG,black widow,noise_augmented,fgsm,tarantula,0.7502,0.0,0
+4,val/n01774384/val_4073.JPEG,black widow,noise_augmented,pgd,tarantula,1.0,0.0,0
+4,val/n01774384/val_4073.JPEG,black widow,noise_augmented,pgd_denoise,tarantula,1.0,0.0,0
+4,val/n01774384/val_4073.JPEG,black widow,adversarial,clean,military uniform,0.0761,0.0051,0
+4,val/n01774384/val_4073.JPEG,black widow,adversarial,gaussian,spiny lobster,0.0746,0.0051,0
+4,val/n01774384/val_4073.JPEG,black widow,adversarial,fgsm,military uniform,0.1443,0.0003,0
+4,val/n01774384/val_4073.JPEG,black widow,adversarial,pgd,military uniform,0.1693,0.0002,0
+4,val/n01774384/val_4073.JPEG,black widow,adversarial,pgd_denoise,basketball,0.0807,0.0013,0
+5,val/n01855672/val_2101.JPEG,goose,baseline,clean,goose,0.9186,0.9186,1
+5,val/n01855672/val_2101.JPEG,goose,baseline,gaussian,goose,0.9955,0.9955,1
+5,val/n01855672/val_2101.JPEG,goose,baseline,fgsm,albatross,0.6332,0.0229,0
+5,val/n01855672/val_2101.JPEG,goose,baseline,pgd,albatross,1.0,0.0,0
+5,val/n01855672/val_2101.JPEG,goose,baseline,pgd_denoise,albatross,0.9445,0.0555,0
+5,val/n01855672/val_2101.JPEG,goose,noise_augmented,clean,goose,0.9891,0.9891,1
+5,val/n01855672/val_2101.JPEG,goose,noise_augmented,gaussian,goose,0.9996,0.9996,1
+5,val/n01855672/val_2101.JPEG,goose,noise_augmented,fgsm,albatross,0.9989,0.0008,0
+5,val/n01855672/val_2101.JPEG,goose,noise_augmented,pgd,albatross,1.0,0.0,0
+5,val/n01855672/val_2101.JPEG,goose,noise_augmented,pgd_denoise,albatross,1.0,0.0,0
+5,val/n01855672/val_2101.JPEG,goose,adversarial,clean,goose,0.4892,0.4892,1
+5,val/n01855672/val_2101.JPEG,goose,adversarial,gaussian,goose,0.4781,0.4781,1
+5,val/n01855672/val_2101.JPEG,goose,adversarial,fgsm,albatross,0.8626,0.0661,0
+5,val/n01855672/val_2101.JPEG,goose,adversarial,pgd,albatross,0.9602,0.0296,0
+5,val/n01855672/val_2101.JPEG,goose,adversarial,pgd_denoise,albatross,0.8525,0.0816,0
+6,val/n01950731/val_4897.JPEG,sea slug,baseline,clean,sea slug,0.9362,0.9362,1
+6,val/n01950731/val_4897.JPEG,sea slug,baseline,gaussian,teddy,0.805,0.0883,0
+6,val/n01950731/val_4897.JPEG,sea slug,baseline,fgsm,teddy,0.9982,0.0,0
+6,val/n01950731/val_4897.JPEG,sea slug,baseline,pgd,teddy,1.0,0.0,0
+6,val/n01950731/val_4897.JPEG,sea slug,baseline,pgd_denoise,teddy,0.8623,0.0139,0
+6,val/n01950731/val_4897.JPEG,sea slug,noise_augmented,clean,sea slug,0.9974,0.9974,1
+6,val/n01950731/val_4897.JPEG,sea slug,noise_augmented,gaussian,sea slug,0.9996,0.9996,1
+6,val/n01950731/val_4897.JPEG,sea slug,noise_augmented,fgsm,teddy,0.9972,0.0,0
+6,val/n01950731/val_4897.JPEG,sea slug,noise_augmented,pgd,teddy,1.0,0.0,0
+6,val/n01950731/val_4897.JPEG,sea slug,noise_augmented,pgd_denoise,teddy,0.9902,0.0092,0
+6,val/n01950731/val_4897.JPEG,sea slug,adversarial,clean,sea slug,0.1723,0.1723,1
+6,val/n01950731/val_4897.JPEG,sea slug,adversarial,gaussian,sea slug,0.1026,0.1026,1
+6,val/n01950731/val_4897.JPEG,sea slug,adversarial,fgsm,lion,0.3068,0.0157,0
+6,val/n01950731/val_4897.JPEG,sea slug,adversarial,pgd,lion,0.866,0.002,0
+6,val/n01950731/val_4897.JPEG,sea slug,adversarial,pgd_denoise,lion,0.7219,0.0071,0
+7,val/n02002724/val_4824.JPEG,black stork,baseline,clean,black stork,1.0,1.0,1
+7,val/n02002724/val_4824.JPEG,black stork,baseline,gaussian,black stork,0.933,0.933,1
+7,val/n02002724/val_4824.JPEG,black stork,baseline,fgsm,hog,0.8341,0.0031,0
+7,val/n02002724/val_4824.JPEG,black stork,baseline,pgd,hog,1.0,0.0,0
+7,val/n02002724/val_4824.JPEG,black stork,baseline,pgd_denoise,black stork,0.9985,0.9985,1
+7,val/n02002724/val_4824.JPEG,black stork,noise_augmented,clean,black stork,1.0,1.0,1
+7,val/n02002724/val_4824.JPEG,black stork,noise_augmented,gaussian,black stork,0.9988,0.9988,1
+7,val/n02002724/val_4824.JPEG,black stork,noise_augmented,fgsm,umbrella,0.4086,0.0001,0
+7,val/n02002724/val_4824.JPEG,black stork,noise_augmented,pgd,umbrella,1.0,0.0,0
+7,val/n02002724/val_4824.JPEG,black stork,noise_augmented,pgd_denoise,black stork,1.0,1.0,1
+7,val/n02002724/val_4824.JPEG,black stork,adversarial,clean,black stork,0.7059,0.7059,1
+7,val/n02002724/val_4824.JPEG,black stork,adversarial,gaussian,black stork,0.6201,0.6201,1
+7,val/n02002724/val_4824.JPEG,black stork,adversarial,fgsm,American alligator,0.1028,0.0501,0
+7,val/n02002724/val_4824.JPEG,black stork,adversarial,pgd,scorpion,0.0866,0.0223,0
+7,val/n02002724/val_4824.JPEG,black stork,adversarial,pgd_denoise,chimpanzee,0.1065,0.0187,0
+8,val/n02058221/val_6245.JPEG,albatross,baseline,clean,albatross,0.5309,0.5309,1
+8,val/n02058221/val_6245.JPEG,albatross,baseline,gaussian,goose,0.4676,0.0543,0
+8,val/n02058221/val_6245.JPEG,albatross,baseline,fgsm,Chihuahua,0.1809,0.0,0
+8,val/n02058221/val_6245.JPEG,albatross,baseline,pgd,barrel,1.0,0.0,0
+8,val/n02058221/val_6245.JPEG,albatross,baseline,pgd_denoise,black stork,0.2459,0.0057,0
+8,val/n02058221/val_6245.JPEG,albatross,noise_augmented,clean,albatross,0.5826,0.5826,1
+8,val/n02058221/val_6245.JPEG,albatross,noise_augmented,gaussian,goose,0.8014,0.0414,0
+8,val/n02058221/val_6245.JPEG,albatross,noise_augmented,fgsm,bow tie,0.1835,0.0002,0
+8,val/n02058221/val_6245.JPEG,albatross,noise_augmented,pgd,bow tie,1.0,0.0,0
+8,val/n02058221/val_6245.JPEG,albatross,noise_augmented,pgd_denoise,goose,0.4637,0.038,0
+8,val/n02058221/val_6245.JPEG,albatross,adversarial,clean,goose,0.2391,0.0727,0
+8,val/n02058221/val_6245.JPEG,albatross,adversarial,gaussian,goose,0.2029,0.0601,0
+8,val/n02058221/val_6245.JPEG,albatross,adversarial,fgsm,goose,0.1354,0.0031,0
+8,val/n02058221/val_6245.JPEG,albatross,adversarial,pgd,goose,0.0953,0.0011,0
+8,val/n02058221/val_6245.JPEG,albatross,adversarial,pgd_denoise,goose,0.0859,0.002,0
+9,val/n02074367/val_81.JPEG,dugong,baseline,clean,dugong,0.9981,0.9981,1
+9,val/n02074367/val_81.JPEG,dugong,baseline,gaussian,jellyfish,0.5249,0.0464,0
+9,val/n02074367/val_81.JPEG,dugong,baseline,fgsm,jellyfish,0.6953,0.0,0
+9,val/n02074367/val_81.JPEG,dugong,baseline,pgd,scorpion,0.9952,0.0,0
+9,val/n02074367/val_81.JPEG,dugong,baseline,pgd_denoise,scorpion,0.5776,0.0049,0
+9,val/n02074367/val_81.JPEG,dugong,noise_augmented,clean,dugong,0.9937,0.9937,1
+9,val/n02074367/val_81.JPEG,dugong,noise_augmented,gaussian,dugong,0.9894,0.9894,1
+9,val/n02074367/val_81.JPEG,dugong,noise_augmented,fgsm,snorkel,0.9887,0.0014,0
+9,val/n02074367/val_81.JPEG,dugong,noise_augmented,pgd,snorkel,1.0,0.0,0
+9,val/n02074367/val_81.JPEG,dugong,noise_augmented,pgd_denoise,snorkel,0.9651,0.0337,0
+9,val/n02074367/val_81.JPEG,dugong,adversarial,clean,dugong,0.5247,0.5247,1
+9,val/n02074367/val_81.JPEG,dugong,adversarial,gaussian,dugong,0.3852,0.3852,1
+9,val/n02074367/val_81.JPEG,dugong,adversarial,fgsm,jellyfish,0.5227,0.0541,0
+9,val/n02074367/val_81.JPEG,dugong,adversarial,pgd,jellyfish,0.6004,0.0375,0
+9,val/n02074367/val_81.JPEG,dugong,adversarial,pgd_denoise,jellyfish,0.4905,0.2041,0
+10,val/n02085620/val_5377.JPEG,Chihuahua,baseline,clean,golden retriever,0.8015,0.0453,0
+10,val/n02085620/val_5377.JPEG,Chihuahua,baseline,gaussian,German shepherd,0.309,0.0446,0
+10,val/n02085620/val_5377.JPEG,Chihuahua,baseline,fgsm,lion,0.6609,0.0001,0
+10,val/n02085620/val_5377.JPEG,Chihuahua,baseline,pgd,golden retriever,1.0,0.0,0
+10,val/n02085620/val_5377.JPEG,Chihuahua,baseline,pgd_denoise,golden retriever,0.9901,0.0,0
+10,val/n02085620/val_5377.JPEG,Chihuahua,noise_augmented,clean,German shepherd,0.3587,0.0416,0
+10,val/n02085620/val_5377.JPEG,Chihuahua,noise_augmented,gaussian,standard poodle,0.2952,0.0523,0
+10,val/n02085620/val_5377.JPEG,Chihuahua,noise_augmented,fgsm,golden retriever,0.4577,0.0006,0
+10,val/n02085620/val_5377.JPEG,Chihuahua,noise_augmented,pgd,golden retriever,0.9469,0.0,0
+10,val/n02085620/val_5377.JPEG,Chihuahua,noise_augmented,pgd_denoise,golden retriever,0.8269,0.0044,0
+10,val/n02085620/val_5377.JPEG,Chihuahua,adversarial,clean,Persian cat,0.1653,0.0321,0
+10,val/n02085620/val_5377.JPEG,Chihuahua,adversarial,gaussian,Persian cat,0.1408,0.0252,0
+10,val/n02085620/val_5377.JPEG,Chihuahua,adversarial,fgsm,Persian cat,0.3682,0.0056,0
+10,val/n02085620/val_5377.JPEG,Chihuahua,adversarial,pgd,Persian cat,0.5242,0.0025,0
+10,val/n02085620/val_5377.JPEG,Chihuahua,adversarial,pgd_denoise,Persian cat,0.5413,0.0049,0
+11,val/n02099601/val_2108.JPEG,golden retriever,baseline,clean,golden retriever,0.9823,0.9823,1
+11,val/n02099601/val_2108.JPEG,golden retriever,baseline,gaussian,golden retriever,0.7725,0.7725,1
+11,val/n02099601/val_2108.JPEG,golden retriever,baseline,fgsm,mushroom,0.4447,0.0011,0
+11,val/n02099601/val_2108.JPEG,golden retriever,baseline,pgd,teddy,1.0,0.0,0
+11,val/n02099601/val_2108.JPEG,golden retriever,baseline,pgd_denoise,lion,0.6869,0.1961,0
+11,val/n02099601/val_2108.JPEG,golden retriever,noise_augmented,clean,lion,0.7223,0.2156,0
+11,val/n02099601/val_2108.JPEG,golden retriever,noise_augmented,gaussian,lion,0.5135,0.4291,0
+11,val/n02099601/val_2108.JPEG,golden retriever,noise_augmented,fgsm,lion,1.0,0.0,0
+11,val/n02099601/val_2108.JPEG,golden retriever,noise_augmented,pgd,lion,1.0,0.0,0
+11,val/n02099601/val_2108.JPEG,golden retriever,noise_augmented,pgd_denoise,lion,1.0,0.0,0
+11,val/n02099601/val_2108.JPEG,golden retriever,adversarial,clean,golden retriever,0.3782,0.3782,1
+11,val/n02099601/val_2108.JPEG,golden retriever,adversarial,gaussian,golden retriever,0.242,0.242,1
+11,val/n02099601/val_2108.JPEG,golden retriever,adversarial,fgsm,teddy,0.2058,0.0317,0
+11,val/n02099601/val_2108.JPEG,golden retriever,adversarial,pgd,teddy,0.2434,0.0146,0
+11,val/n02099601/val_2108.JPEG,golden retriever,adversarial,pgd_denoise,teddy,0.1339,0.0477,0
+12,val/n02106662/val_5720.JPEG,German shepherd,baseline,clean,lakeside,0.1052,0.0112,0
+12,val/n02106662/val_5720.JPEG,German shepherd,baseline,gaussian,hog,0.1263,0.0312,0
+12,val/n02106662/val_5720.JPEG,German shepherd,baseline,fgsm,brain coral,0.2417,0.0,0
+12,val/n02106662/val_5720.JPEG,German shepherd,baseline,pgd,steel arch bridge,1.0,0.0,0
+12,val/n02106662/val_5720.JPEG,German shepherd,baseline,pgd_denoise,steel arch bridge,0.4433,0.0,0
+12,val/n02106662/val_5720.JPEG,German shepherd,noise_augmented,clean,umbrella,0.223,0.0042,0
+12,val/n02106662/val_5720.JPEG,German shepherd,noise_augmented,gaussian,umbrella,0.2816,0.0007,0
+12,val/n02106662/val_5720.JPEG,German shepherd,noise_augmented,fgsm,bannister,0.2914,0.0,0
+12,val/n02106662/val_5720.JPEG,German shepherd,noise_augmented,pgd,suspension bridge,1.0,0.0,0
+12,val/n02106662/val_5720.JPEG,German shepherd,noise_augmented,pgd_denoise,suspension bridge,0.2925,0.0,0
+12,val/n02106662/val_5720.JPEG,German shepherd,adversarial,clean,lawn mower,0.0778,0.0126,0
+12,val/n02106662/val_5720.JPEG,German shepherd,adversarial,gaussian,lawn mower,0.0729,0.0108,0
+12,val/n02106662/val_5720.JPEG,German shepherd,adversarial,fgsm,lakeside,0.1193,0.0044,0
+12,val/n02106662/val_5720.JPEG,German shepherd,adversarial,pgd,lakeside,0.1617,0.0028,0
+12,val/n02106662/val_5720.JPEG,German shepherd,adversarial,pgd_denoise,lakeside,0.0779,0.0057,0
+13,val/n02123394/val_5196.JPEG,Persian cat,baseline,clean,Persian cat,0.3223,0.3223,1
+13,val/n02123394/val_5196.JPEG,Persian cat,baseline,gaussian,bow tie,0.5587,0.2134,0
+13,val/n02123394/val_5196.JPEG,Persian cat,baseline,fgsm,backpack,0.6327,0.0,0
+13,val/n02123394/val_5196.JPEG,Persian cat,baseline,pgd,backpack,1.0,0.0,0
+13,val/n02123394/val_5196.JPEG,Persian cat,baseline,pgd_denoise,chimpanzee,0.6493,0.0059,0
+13,val/n02123394/val_5196.JPEG,Persian cat,noise_augmented,clean,Persian cat,0.9058,0.9058,1
+13,val/n02123394/val_5196.JPEG,Persian cat,noise_augmented,gaussian,Persian cat,0.9709,0.9709,1
+13,val/n02123394/val_5196.JPEG,Persian cat,noise_augmented,fgsm,frying pan,0.4413,0.0,0
+13,val/n02123394/val_5196.JPEG,Persian cat,noise_augmented,pgd,gondola,1.0,0.0,0
+13,val/n02123394/val_5196.JPEG,Persian cat,noise_augmented,pgd_denoise,guinea pig,0.4953,0.2195,0
+13,val/n02123394/val_5196.JPEG,Persian cat,adversarial,clean,Persian cat,0.8151,0.8151,1
+13,val/n02123394/val_5196.JPEG,Persian cat,adversarial,gaussian,Persian cat,0.6565,0.6565,1
+13,val/n02123394/val_5196.JPEG,Persian cat,adversarial,fgsm,chimpanzee,0.1614,0.1,0
+13,val/n02123394/val_5196.JPEG,Persian cat,adversarial,pgd,chimpanzee,0.5586,0.0366,0
+13,val/n02123394/val_5196.JPEG,Persian cat,adversarial,pgd_denoise,Persian cat,0.3198,0.3198,1
+14,val/n02132136/val_3703.JPEG,brown bear,baseline,clean,brown bear,0.9365,0.9365,1
+14,val/n02132136/val_3703.JPEG,brown bear,baseline,gaussian,brown bear,0.6608,0.6608,1
+14,val/n02132136/val_3703.JPEG,brown bear,baseline,fgsm,German shepherd,0.35,0.0005,0
+14,val/n02132136/val_3703.JPEG,brown bear,baseline,pgd,golden retriever,0.9994,0.0,0
+14,val/n02132136/val_3703.JPEG,brown bear,baseline,pgd_denoise,lion,0.8566,0.0949,0
+14,val/n02132136/val_3703.JPEG,brown bear,noise_augmented,clean,lion,0.5391,0.1779,0
+14,val/n02132136/val_3703.JPEG,brown bear,noise_augmented,gaussian,German shepherd,0.3922,0.3308,0
+14,val/n02132136/val_3703.JPEG,brown bear,noise_augmented,fgsm,lion,0.788,0.0,0
+14,val/n02132136/val_3703.JPEG,brown bear,noise_augmented,pgd,koala,1.0,0.0,0
+14,val/n02132136/val_3703.JPEG,brown bear,noise_augmented,pgd_denoise,koala,0.9999,0.0,0
+14,val/n02132136/val_3703.JPEG,brown bear,adversarial,clean,brown bear,0.3531,0.3531,1
+14,val/n02132136/val_3703.JPEG,brown bear,adversarial,gaussian,brown bear,0.3083,0.3083,1
+14,val/n02132136/val_3703.JPEG,brown bear,adversarial,fgsm,orangutan,0.0895,0.0581,0
+14,val/n02132136/val_3703.JPEG,brown bear,adversarial,pgd,German shepherd,0.21,0.0184,0
+14,val/n02132136/val_3703.JPEG,brown bear,adversarial,pgd_denoise,Yorkshire terrier,0.1253,0.0295,0
+15,val/n02226429/val_8952.JPEG,grasshopper,baseline,clean,grasshopper,0.6189,0.6189,1
+15,val/n02226429/val_8952.JPEG,grasshopper,baseline,gaussian,mantis,0.4808,0.0685,0
+15,val/n02226429/val_8952.JPEG,grasshopper,baseline,fgsm,projectile,0.0916,0.0001,0
+15,val/n02226429/val_8952.JPEG,grasshopper,baseline,pgd,binoculars,1.0,0.0,0
+15,val/n02226429/val_8952.JPEG,grasshopper,baseline,pgd_denoise,parking meter,0.6202,0.0005,0
+15,val/n02226429/val_8952.JPEG,grasshopper,noise_augmented,clean,mantis,0.6555,0.1458,0
+15,val/n02226429/val_8952.JPEG,grasshopper,noise_augmented,gaussian,mantis,0.7792,0.1949,0
+15,val/n02226429/val_8952.JPEG,grasshopper,noise_augmented,fgsm,mantis,0.5046,0.0008,0
+15,val/n02226429/val_8952.JPEG,grasshopper,noise_augmented,pgd,walking stick,1.0,0.0,0
+15,val/n02226429/val_8952.JPEG,grasshopper,noise_augmented,pgd_denoise,walking stick,0.9995,0.0,0
+15,val/n02226429/val_8952.JPEG,grasshopper,adversarial,clean,dugong,0.0536,0.0094,0
+15,val/n02226429/val_8952.JPEG,grasshopper,adversarial,gaussian,dam,0.0781,0.0034,0
+15,val/n02226429/val_8952.JPEG,grasshopper,adversarial,fgsm,cliff,0.0799,0.0004,0
+15,val/n02226429/val_8952.JPEG,grasshopper,adversarial,pgd,cliff,0.1232,0.0002,0
+15,val/n02226429/val_8952.JPEG,grasshopper,adversarial,pgd_denoise,dugong,0.1432,0.0003,0
+16,val/n02231487/val_45.JPEG,walking stick,baseline,clean,walking stick,0.8742,0.8742,1
+16,val/n02231487/val_45.JPEG,walking stick,baseline,gaussian,chain,0.4466,0.2894,0
+16,val/n02231487/val_45.JPEG,walking stick,baseline,fgsm,chain,0.3047,0.0001,0
+16,val/n02231487/val_45.JPEG,walking stick,baseline,pgd,altar,1.0,0.0,0
+16,val/n02231487/val_45.JPEG,walking stick,baseline,pgd_denoise,cardigan,0.3828,0.0068,0
+16,val/n02231487/val_45.JPEG,walking stick,noise_augmented,clean,walking stick,0.6534,0.6534,1
+16,val/n02231487/val_45.JPEG,walking stick,noise_augmented,gaussian,walking stick,0.5014,0.5014,1
+16,val/n02231487/val_45.JPEG,walking stick,noise_augmented,fgsm,vestment,0.3387,0.0016,0
+16,val/n02231487/val_45.JPEG,walking stick,noise_augmented,pgd,scorpion,1.0,0.0,0
+16,val/n02231487/val_45.JPEG,walking stick,noise_augmented,pgd_denoise,tarantula,0.438,0.0169,0
+16,val/n02231487/val_45.JPEG,walking stick,adversarial,clean,nail,0.2057,0.0834,0
+16,val/n02231487/val_45.JPEG,walking stick,adversarial,gaussian,nail,0.1902,0.0714,0
+16,val/n02231487/val_45.JPEG,walking stick,adversarial,fgsm,altar,0.067,0.0108,0
+16,val/n02231487/val_45.JPEG,walking stick,adversarial,pgd,altar,0.1155,0.0061,0
+16,val/n02231487/val_45.JPEG,walking stick,adversarial,pgd_denoise,altar,0.0866,0.0091,0
+17,val/n02403003/val_872.JPEG,ox,baseline,clean,ox,0.8642,0.8642,1
+17,val/n02403003/val_872.JPEG,ox,baseline,gaussian,bison,0.5472,0.0248,0
+17,val/n02403003/val_872.JPEG,ox,baseline,fgsm,orangutan,0.4544,0.0003,0
+17,val/n02403003/val_872.JPEG,ox,baseline,pgd,cougar,1.0,0.0,0
+17,val/n02403003/val_872.JPEG,ox,baseline,pgd_denoise,bison,0.7094,0.2828,0
+17,val/n02403003/val_872.JPEG,ox,noise_augmented,clean,ox,0.9994,0.9994,1
+17,val/n02403003/val_872.JPEG,ox,noise_augmented,gaussian,ox,0.9895,0.9895,1
+17,val/n02403003/val_872.JPEG,ox,noise_augmented,fgsm,orangutan,0.3773,0.0003,0
+17,val/n02403003/val_872.JPEG,ox,noise_augmented,pgd,orangutan,1.0,0.0,0
+17,val/n02403003/val_872.JPEG,ox,noise_augmented,pgd_denoise,orangutan,1.0,0.0,0
+17,val/n02403003/val_872.JPEG,ox,adversarial,clean,bison,0.2433,0.2419,0
+17,val/n02403003/val_872.JPEG,ox,adversarial,gaussian,bison,0.2391,0.155,0
+17,val/n02403003/val_872.JPEG,ox,adversarial,fgsm,brown bear,0.1691,0.0234,0
+17,val/n02403003/val_872.JPEG,ox,adversarial,pgd,baboon,0.255,0.0105,0
+17,val/n02403003/val_872.JPEG,ox,adversarial,pgd_denoise,baboon,0.2701,0.0082,0
+18,val/n02410509/val_9589.JPEG,bison,baseline,clean,bison,0.8899,0.8899,1
+18,val/n02410509/val_9589.JPEG,bison,baseline,gaussian,bison,0.9548,0.9548,1
+18,val/n02410509/val_9589.JPEG,bison,baseline,fgsm,hog,0.7506,0.0101,0
+18,val/n02410509/val_9589.JPEG,bison,baseline,pgd,bighorn,1.0,0.0,0
+18,val/n02410509/val_9589.JPEG,bison,baseline,pgd_denoise,bighorn,0.9186,0.0162,0
+18,val/n02410509/val_9589.JPEG,bison,noise_augmented,clean,bison,0.5714,0.5714,1
+18,val/n02410509/val_9589.JPEG,bison,noise_augmented,gaussian,bison,0.7562,0.7562,1
+18,val/n02410509/val_9589.JPEG,bison,noise_augmented,fgsm,African elephant,0.345,0.0001,0
+18,val/n02410509/val_9589.JPEG,bison,noise_augmented,pgd,African elephant,1.0,0.0,0
+18,val/n02410509/val_9589.JPEG,bison,noise_augmented,pgd_denoise,African elephant,0.9998,0.0001,0
+18,val/n02410509/val_9589.JPEG,bison,adversarial,clean,bison,0.6507,0.6507,1
+18,val/n02410509/val_9589.JPEG,bison,adversarial,gaussian,bison,0.66,0.66,1
+18,val/n02410509/val_9589.JPEG,bison,adversarial,fgsm,hog,0.1504,0.1077,0
+18,val/n02410509/val_9589.JPEG,bison,adversarial,pgd,hog,0.1123,0.0538,0
+18,val/n02410509/val_9589.JPEG,bison,adversarial,pgd_denoise,hog,0.1055,0.0496,0
+19,val/n02481823/val_8869.JPEG,chimpanzee,baseline,clean,Labrador retriever,0.245,0.0188,0
+19,val/n02481823/val_8869.JPEG,chimpanzee,baseline,gaussian,Labrador retriever,0.5094,0.0044,0
+19,val/n02481823/val_8869.JPEG,chimpanzee,baseline,fgsm,Labrador retriever,0.6754,0.0,0
+19,val/n02481823/val_8869.JPEG,chimpanzee,baseline,pgd,Labrador retriever,0.9995,0.0,0
+19,val/n02481823/val_8869.JPEG,chimpanzee,baseline,pgd_denoise,Labrador retriever,0.9986,0.0,0
+19,val/n02481823/val_8869.JPEG,chimpanzee,noise_augmented,clean,chimpanzee,0.4087,0.4087,1
+19,val/n02481823/val_8869.JPEG,chimpanzee,noise_augmented,gaussian,Labrador retriever,0.6085,0.1385,0
+19,val/n02481823/val_8869.JPEG,chimpanzee,noise_augmented,fgsm,Labrador retriever,0.096,0.0001,0
+19,val/n02481823/val_8869.JPEG,chimpanzee,noise_augmented,pgd,Labrador retriever,1.0,0.0,0
+19,val/n02481823/val_8869.JPEG,chimpanzee,noise_augmented,pgd_denoise,Labrador retriever,0.8728,0.0,0
+19,val/n02481823/val_8869.JPEG,chimpanzee,adversarial,clean,cockroach,0.1839,0.0048,0
+19,val/n02481823/val_8869.JPEG,chimpanzee,adversarial,gaussian,cockroach,0.1547,0.0046,0
+19,val/n02481823/val_8869.JPEG,chimpanzee,adversarial,fgsm,cockroach,0.3462,0.0008,0
+19,val/n02481823/val_8869.JPEG,chimpanzee,adversarial,pgd,slug,0.3213,0.0004,0
+19,val/n02481823/val_8869.JPEG,chimpanzee,adversarial,pgd_denoise,cockroach,0.3409,0.0009,0
+20,val/n02486410/val_1859.JPEG,baboon,baseline,clean,baboon,0.4988,0.4988,1
+20,val/n02486410/val_1859.JPEG,baboon,baseline,gaussian,baboon,0.7901,0.7901,1
+20,val/n02486410/val_1859.JPEG,baboon,baseline,fgsm,German shepherd,0.3162,0.0002,0
+20,val/n02486410/val_1859.JPEG,baboon,baseline,pgd,lakeside,1.0,0.0,0
+20,val/n02486410/val_1859.JPEG,baboon,baseline,pgd_denoise,lakeside,0.9296,0.0,0
+20,val/n02486410/val_1859.JPEG,baboon,noise_augmented,clean,seashore,0.3975,0.2067,0
+20,val/n02486410/val_1859.JPEG,baboon,noise_augmented,gaussian,baboon,0.957,0.957,1
+20,val/n02486410/val_1859.JPEG,baboon,noise_augmented,fgsm,lakeside,0.5812,0.0002,0
+20,val/n02486410/val_1859.JPEG,baboon,noise_augmented,pgd,seashore,0.7391,0.0,0
+20,val/n02486410/val_1859.JPEG,baboon,noise_augmented,pgd_denoise,lakeside,0.6663,0.0,0
+20,val/n02486410/val_1859.JPEG,baboon,adversarial,clean,baboon,0.1504,0.1504,1
+20,val/n02486410/val_1859.JPEG,baboon,adversarial,gaussian,dam,0.148,0.0794,0
+20,val/n02486410/val_1859.JPEG,baboon,adversarial,fgsm,dam,0.2263,0.008,0
+20,val/n02486410/val_1859.JPEG,baboon,adversarial,pgd,dam,0.3256,0.0032,0
+20,val/n02486410/val_1859.JPEG,baboon,adversarial,pgd_denoise,dam,0.24,0.0063,0
+21,val/n02504458/val_7289.JPEG,African elephant,baseline,clean,African elephant,0.4687,0.4687,1
+21,val/n02504458/val_7289.JPEG,African elephant,baseline,gaussian,thatch,0.7039,0.0002,0
+21,val/n02504458/val_7289.JPEG,African elephant,baseline,fgsm,parking meter,0.2578,0.0,0
+21,val/n02504458/val_7289.JPEG,African elephant,baseline,pgd,fountain,1.0,0.0,0
+21,val/n02504458/val_7289.JPEG,African elephant,baseline,pgd_denoise,fountain,0.9036,0.0001,0
+21,val/n02504458/val_7289.JPEG,African elephant,noise_augmented,clean,African elephant,0.9425,0.9425,1
+21,val/n02504458/val_7289.JPEG,African elephant,noise_augmented,gaussian,lakeside,0.191,0.0067,0
+21,val/n02504458/val_7289.JPEG,African elephant,noise_augmented,fgsm,lakeside,0.3335,0.0004,0
+21,val/n02504458/val_7289.JPEG,African elephant,noise_augmented,pgd,CD player,1.0,0.0,0
+21,val/n02504458/val_7289.JPEG,African elephant,noise_augmented,pgd_denoise,CD player,0.9997,0.0,0
+21,val/n02504458/val_7289.JPEG,African elephant,adversarial,clean,thatch,0.1859,0.1844,0
+21,val/n02504458/val_7289.JPEG,African elephant,adversarial,gaussian,thatch,0.2056,0.1313,0
+21,val/n02504458/val_7289.JPEG,African elephant,adversarial,fgsm,thatch,0.242,0.0155,0
+21,val/n02504458/val_7289.JPEG,African elephant,adversarial,pgd,thatch,0.3975,0.0077,0
+21,val/n02504458/val_7289.JPEG,African elephant,adversarial,pgd_denoise,thatch,0.2399,0.0248,0
+22,val/n02509815/val_7410.JPEG,lesser panda,baseline,clean,lesser panda,0.6891,0.6891,1
+22,val/n02509815/val_7410.JPEG,lesser panda,baseline,gaussian,guinea pig,0.4001,0.0314,0
+22,val/n02509815/val_7410.JPEG,lesser panda,baseline,fgsm,guinea pig,0.3783,0.0002,0
+22,val/n02509815/val_7410.JPEG,lesser panda,baseline,pgd,academic gown,1.0,0.0,0
+22,val/n02509815/val_7410.JPEG,lesser panda,baseline,pgd_denoise,academic gown,0.5015,0.0223,0
+22,val/n02509815/val_7410.JPEG,lesser panda,noise_augmented,clean,guinea pig,0.6317,0.0318,0
+22,val/n02509815/val_7410.JPEG,lesser panda,noise_augmented,gaussian,guinea pig,0.5965,0.0018,0
+22,val/n02509815/val_7410.JPEG,lesser panda,noise_augmented,fgsm,guinea pig,0.9896,0.0,0
+22,val/n02509815/val_7410.JPEG,lesser panda,noise_augmented,pgd,guinea pig,1.0,0.0,0
+22,val/n02509815/val_7410.JPEG,lesser panda,noise_augmented,pgd_denoise,guinea pig,1.0,0.0,0
+22,val/n02509815/val_7410.JPEG,lesser panda,adversarial,clean,Labrador retriever,0.2079,0.0338,0
+22,val/n02509815/val_7410.JPEG,lesser panda,adversarial,gaussian,Labrador retriever,0.1648,0.0351,0
+22,val/n02509815/val_7410.JPEG,lesser panda,adversarial,fgsm,Labrador retriever,0.2327,0.0015,0
+22,val/n02509815/val_7410.JPEG,lesser panda,adversarial,pgd,Labrador retriever,0.2952,0.0007,0
+22,val/n02509815/val_7410.JPEG,lesser panda,adversarial,pgd_denoise,Labrador retriever,0.2493,0.0026,0
+23,val/n02666196/val_2387.JPEG,abacus,baseline,clean,computer keyboard,0.8899,0.0958,0
+23,val/n02666196/val_2387.JPEG,abacus,baseline,gaussian,computer keyboard,0.9893,0.0107,0
+23,val/n02666196/val_2387.JPEG,abacus,baseline,fgsm,computer keyboard,1.0,0.0,0
+23,val/n02666196/val_2387.JPEG,abacus,baseline,pgd,computer keyboard,1.0,0.0,0
+23,val/n02666196/val_2387.JPEG,abacus,baseline,pgd_denoise,computer keyboard,0.9847,0.0153,0
+23,val/n02666196/val_2387.JPEG,abacus,noise_augmented,clean,abacus,0.8814,0.8814,1
+23,val/n02666196/val_2387.JPEG,abacus,noise_augmented,gaussian,abacus,0.9608,0.9608,1
+23,val/n02666196/val_2387.JPEG,abacus,noise_augmented,fgsm,computer keyboard,0.988,0.0001,0
+23,val/n02666196/val_2387.JPEG,abacus,noise_augmented,pgd,computer keyboard,1.0,0.0,0
+23,val/n02666196/val_2387.JPEG,abacus,noise_augmented,pgd_denoise,computer keyboard,1.0,0.0,0
+23,val/n02666196/val_2387.JPEG,abacus,adversarial,clean,computer keyboard,0.8168,0.1248,0
+23,val/n02666196/val_2387.JPEG,abacus,adversarial,gaussian,computer keyboard,0.7995,0.1145,0
+23,val/n02666196/val_2387.JPEG,abacus,adversarial,fgsm,computer keyboard,0.9758,0.0087,0
+23,val/n02666196/val_2387.JPEG,abacus,adversarial,pgd,computer keyboard,0.9937,0.0032,0
+23,val/n02666196/val_2387.JPEG,abacus,adversarial,pgd_denoise,computer keyboard,0.9723,0.0148,0
+24,val/n02730930/val_784.JPEG,apron,baseline,clean,apron,0.4778,0.4778,1
+24,val/n02730930/val_784.JPEG,apron,baseline,gaussian,poncho,0.6129,0.0214,0
+24,val/n02730930/val_784.JPEG,apron,baseline,fgsm,sombrero,0.9023,0.0,0
+24,val/n02730930/val_784.JPEG,apron,baseline,pgd,sombrero,1.0,0.0,0
+24,val/n02730930/val_784.JPEG,apron,baseline,pgd_denoise,poncho,0.4314,0.0708,0
+24,val/n02730930/val_784.JPEG,apron,noise_augmented,clean,sock,0.4149,0.3422,0
+24,val/n02730930/val_784.JPEG,apron,noise_augmented,gaussian,apron,0.4132,0.4132,1
+24,val/n02730930/val_784.JPEG,apron,noise_augmented,fgsm,sock,0.9985,0.0,0
+24,val/n02730930/val_784.JPEG,apron,noise_augmented,pgd,sock,1.0,0.0,0
+24,val/n02730930/val_784.JPEG,apron,noise_augmented,pgd_denoise,sock,1.0,0.0,0
+24,val/n02730930/val_784.JPEG,apron,adversarial,clean,cardigan,0.253,0.1039,0
+24,val/n02730930/val_784.JPEG,apron,adversarial,gaussian,poncho,0.274,0.0993,0
+24,val/n02730930/val_784.JPEG,apron,adversarial,fgsm,sock,0.3772,0.0079,0
+24,val/n02730930/val_784.JPEG,apron,adversarial,pgd,sock,0.5923,0.0033,0
+24,val/n02730930/val_784.JPEG,apron,adversarial,pgd_denoise,sock,0.4096,0.0082,0
+25,val/n02795169/val_9279.JPEG,barrel,baseline,clean,ice cream,0.2157,0.0261,0
+25,val/n02795169/val_9279.JPEG,barrel,baseline,gaussian,pill bottle,0.4013,0.008,0
+25,val/n02795169/val_9279.JPEG,barrel,baseline,fgsm,pill bottle,0.487,0.0,0
+25,val/n02795169/val_9279.JPEG,barrel,baseline,pgd,teapot,1.0,0.0,0
+25,val/n02795169/val_9279.JPEG,barrel,baseline,pgd_denoise,teapot,0.7446,0.0005,0
+25,val/n02795169/val_9279.JPEG,barrel,noise_augmented,clean,beaker,0.5723,0.0157,0
+25,val/n02795169/val_9279.JPEG,barrel,noise_augmented,gaussian,beaker,0.4307,0.0348,0
+25,val/n02795169/val_9279.JPEG,barrel,noise_augmented,fgsm,beaker,0.6268,0.0002,0
+25,val/n02795169/val_9279.JPEG,barrel,noise_augmented,pgd,beaker,1.0,0.0,0
+25,val/n02795169/val_9279.JPEG,barrel,noise_augmented,pgd_denoise,water jug,0.9907,0.0,0
+25,val/n02795169/val_9279.JPEG,barrel,adversarial,clean,pill bottle,0.3128,0.0624,0
+25,val/n02795169/val_9279.JPEG,barrel,adversarial,gaussian,pill bottle,0.1931,0.061,0
+25,val/n02795169/val_9279.JPEG,barrel,adversarial,fgsm,pill bottle,0.6163,0.0051,0
+25,val/n02795169/val_9279.JPEG,barrel,adversarial,pgd,pill bottle,0.9169,0.0013,0
+25,val/n02795169/val_9279.JPEG,barrel,adversarial,pgd_denoise,pill bottle,0.9342,0.0011,0
+26,val/n02814533/val_3431.JPEG,beach wagon,baseline,clean,beach wagon,0.3102,0.3102,1
+26,val/n02814533/val_3431.JPEG,beach wagon,baseline,gaussian,magnetic compass,0.1881,0.039,0
+26,val/n02814533/val_3431.JPEG,beach wagon,baseline,fgsm,sandal,0.8513,0.0,0
+26,val/n02814533/val_3431.JPEG,beach wagon,baseline,pgd,sandal,1.0,0.0,0
+26,val/n02814533/val_3431.JPEG,beach wagon,baseline,pgd_denoise,sandal,0.9948,0.0,0
+26,val/n02814533/val_3431.JPEG,beach wagon,noise_augmented,clean,beach wagon,0.9073,0.9073,1
+26,val/n02814533/val_3431.JPEG,beach wagon,noise_augmented,gaussian,beach wagon,0.9804,0.9804,1
+26,val/n02814533/val_3431.JPEG,beach wagon,noise_augmented,fgsm,sports car,0.9641,0.0008,0
+26,val/n02814533/val_3431.JPEG,beach wagon,noise_augmented,pgd,CD player,1.0,0.0,0
+26,val/n02814533/val_3431.JPEG,beach wagon,noise_augmented,pgd_denoise,CD player,0.9203,0.001,0
+26,val/n02814533/val_3431.JPEG,beach wagon,adversarial,clean,beach wagon,0.2246,0.2246,1
+26,val/n02814533/val_3431.JPEG,beach wagon,adversarial,gaussian,beach wagon,0.2248,0.2248,1
+26,val/n02814533/val_3431.JPEG,beach wagon,adversarial,fgsm,magnetic compass,0.5873,0.0076,0
+26,val/n02814533/val_3431.JPEG,beach wagon,adversarial,pgd,magnetic compass,0.7855,0.0027,0
+26,val/n02814533/val_3431.JPEG,beach wagon,adversarial,pgd_denoise,magnetic compass,0.4988,0.0091,0
+27,val/n02814860/val_2909.JPEG,beacon,baseline,clean,beacon,0.9998,0.9998,1
+27,val/n02814860/val_2909.JPEG,beacon,baseline,gaussian,beacon,0.9989,0.9989,1
+27,val/n02814860/val_2909.JPEG,beacon,baseline,fgsm,parking meter,0.0805,0.0035,0
+27,val/n02814860/val_2909.JPEG,beacon,baseline,pgd,hog,1.0,0.0,0
+27,val/n02814860/val_2909.JPEG,beacon,baseline,pgd_denoise,hog,0.4691,0.012,0
+27,val/n02814860/val_2909.JPEG,beacon,noise_augmented,clean,beacon,0.9916,0.9916,1
+27,val/n02814860/val_2909.JPEG,beacon,noise_augmented,gaussian,beacon,0.9719,0.9719,1
+27,val/n02814860/val_2909.JPEG,beacon,noise_augmented,fgsm,barn,0.2807,0.0278,0
+27,val/n02814860/val_2909.JPEG,beacon,noise_augmented,pgd,hog,1.0,0.0,0
+27,val/n02814860/val_2909.JPEG,beacon,noise_augmented,pgd_denoise,hog,0.2557,0.0138,0
+27,val/n02814860/val_2909.JPEG,beacon,adversarial,clean,beacon,0.8849,0.8849,1
+27,val/n02814860/val_2909.JPEG,beacon,adversarial,gaussian,beacon,0.8311,0.8311,1
+27,val/n02814860/val_2909.JPEG,beacon,adversarial,fgsm,beacon,0.4241,0.4241,1
+27,val/n02814860/val_2909.JPEG,beacon,adversarial,pgd,beacon,0.283,0.283,1
+27,val/n02814860/val_2909.JPEG,beacon,adversarial,pgd_denoise,beacon,0.4707,0.4707,1
+28,val/n02841315/val_6610.JPEG,binoculars,baseline,clean,binoculars,0.9677,0.9677,1
+28,val/n02841315/val_6610.JPEG,binoculars,baseline,gaussian,parking meter,0.533,0.0672,0
+28,val/n02841315/val_6610.JPEG,binoculars,baseline,fgsm,stopwatch,0.6241,0.006,0
+28,val/n02841315/val_6610.JPEG,binoculars,baseline,pgd,stopwatch,1.0,0.0,0
+28,val/n02841315/val_6610.JPEG,binoculars,baseline,pgd_denoise,magnetic compass,0.5357,0.0267,0
+28,val/n02841315/val_6610.JPEG,binoculars,noise_augmented,clean,steel arch bridge,0.6524,0.0967,0
+28,val/n02841315/val_6610.JPEG,binoculars,noise_augmented,gaussian,bannister,0.2921,0.1942,0
+28,val/n02841315/val_6610.JPEG,binoculars,noise_augmented,fgsm,steel arch bridge,0.9699,0.0,0
+28,val/n02841315/val_6610.JPEG,binoculars,noise_augmented,pgd,steel arch bridge,1.0,0.0,0
+28,val/n02841315/val_6610.JPEG,binoculars,noise_augmented,pgd_denoise,steel arch bridge,0.9559,0.0052,0
+28,val/n02841315/val_6610.JPEG,binoculars,adversarial,clean,steel arch bridge,0.2076,0.1595,0
+28,val/n02841315/val_6610.JPEG,binoculars,adversarial,gaussian,steel arch bridge,0.2822,0.0547,0
+28,val/n02841315/val_6610.JPEG,binoculars,adversarial,fgsm,steel arch bridge,0.2226,0.0071,0
+28,val/n02841315/val_6610.JPEG,binoculars,adversarial,pgd,steel arch bridge,0.2123,0.0037,0
+28,val/n02841315/val_6610.JPEG,binoculars,adversarial,pgd_denoise,dam,0.1676,0.0056,0
+29,val/n02977058/val_5554.JPEG,cash machine,baseline,clean,cash machine,0.8903,0.8903,1
+29,val/n02977058/val_5554.JPEG,cash machine,baseline,gaussian,cash machine,0.6922,0.6922,1
+29,val/n02977058/val_5554.JPEG,cash machine,baseline,fgsm,iPod,0.5674,0.0009,0
+29,val/n02977058/val_5554.JPEG,cash machine,baseline,pgd,iPod,1.0,0.0,0
+29,val/n02977058/val_5554.JPEG,cash machine,baseline,pgd_denoise,iPod,0.9191,0.0003,0
+29,val/n02977058/val_5554.JPEG,cash machine,noise_augmented,clean,cash machine,0.799,0.799,1
+29,val/n02977058/val_5554.JPEG,cash machine,noise_augmented,gaussian,cash machine,0.9666,0.9666,1
+29,val/n02977058/val_5554.JPEG,cash machine,noise_augmented,fgsm,CD player,0.9867,0.0002,0
+29,val/n02977058/val_5554.JPEG,cash machine,noise_augmented,pgd,CD player,1.0,0.0,0
+29,val/n02977058/val_5554.JPEG,cash machine,noise_augmented,pgd_denoise,CD player,0.9997,0.0001,0
+29,val/n02977058/val_5554.JPEG,cash machine,adversarial,clean,cash machine,0.2542,0.2542,1
+29,val/n02977058/val_5554.JPEG,cash machine,adversarial,gaussian,scoreboard,0.3024,0.1597,0
+29,val/n02977058/val_5554.JPEG,cash machine,adversarial,fgsm,scoreboard,0.4785,0.0273,0
+29,val/n02977058/val_5554.JPEG,cash machine,adversarial,pgd,scoreboard,0.6324,0.0172,0
+29,val/n02977058/val_5554.JPEG,cash machine,adversarial,pgd_denoise,scoreboard,0.2043,0.1186,0
+30,val/n02988304/val_4183.JPEG,CD player,baseline,clean,CD player,0.4458,0.4458,1
+30,val/n02988304/val_4183.JPEG,CD player,baseline,gaussian,lampshade,0.6335,0.0103,0
+30,val/n02988304/val_4183.JPEG,CD player,baseline,fgsm,thatch,0.4262,0.0001,0
+30,val/n02988304/val_4183.JPEG,CD player,baseline,pgd,thatch,1.0,0.0,0
+30,val/n02988304/val_4183.JPEG,CD player,baseline,pgd_denoise,thatch,0.8059,0.0,0
+30,val/n02988304/val_4183.JPEG,CD player,noise_augmented,clean,dining table,0.6667,0.0824,0
+30,val/n02988304/val_4183.JPEG,CD player,noise_augmented,gaussian,lampshade,0.4913,0.0368,0
+30,val/n02988304/val_4183.JPEG,CD player,noise_augmented,fgsm,dining table,0.9709,0.0,0
+30,val/n02988304/val_4183.JPEG,CD player,noise_augmented,pgd,lampshade,1.0,0.0,0
+30,val/n02988304/val_4183.JPEG,CD player,noise_augmented,pgd_denoise,lampshade,1.0,0.0,0
+30,val/n02988304/val_4183.JPEG,CD player,adversarial,clean,birdhouse,0.5167,0.0442,0
+30,val/n02988304/val_4183.JPEG,CD player,adversarial,gaussian,birdhouse,0.4641,0.0263,0
+30,val/n02988304/val_4183.JPEG,CD player,adversarial,fgsm,birdhouse,0.7651,0.0017,0
+30,val/n02988304/val_4183.JPEG,CD player,adversarial,pgd,birdhouse,0.8111,0.0009,0
+30,val/n02988304/val_4183.JPEG,CD player,adversarial,pgd_denoise,birdhouse,0.6689,0.0029,0
+31,val/n02999410/val_8449.JPEG,chain,baseline,clean,chain,0.9997,0.9997,1
+31,val/n02999410/val_8449.JPEG,chain,baseline,gaussian,chain,0.9465,0.9465,1
+31,val/n02999410/val_8449.JPEG,chain,baseline,fgsm,parking meter,0.3342,0.0002,0
+31,val/n02999410/val_8449.JPEG,chain,baseline,pgd,trolleybus,1.0,0.0,0
+31,val/n02999410/val_8449.JPEG,chain,baseline,pgd_denoise,chain,0.9926,0.9926,1
+31,val/n02999410/val_8449.JPEG,chain,noise_augmented,clean,chain,0.9995,0.9995,1
+31,val/n02999410/val_8449.JPEG,chain,noise_augmented,gaussian,chain,0.9674,0.9674,1
+31,val/n02999410/val_8449.JPEG,chain,noise_augmented,fgsm,steel arch bridge,0.3997,0.0013,0
+31,val/n02999410/val_8449.JPEG,chain,noise_augmented,pgd,parking meter,1.0,0.0,0
+31,val/n02999410/val_8449.JPEG,chain,noise_augmented,pgd_denoise,chain,0.6852,0.6852,1
+31,val/n02999410/val_8449.JPEG,chain,adversarial,clean,chain,0.9947,0.9947,1
+31,val/n02999410/val_8449.JPEG,chain,adversarial,gaussian,chain,0.9914,0.9914,1
+31,val/n02999410/val_8449.JPEG,chain,adversarial,fgsm,chain,0.714,0.714,1
+31,val/n02999410/val_8449.JPEG,chain,adversarial,pgd,chain,0.435,0.435,1
+31,val/n02999410/val_8449.JPEG,chain,adversarial,pgd_denoise,chain,0.5362,0.5362,1
+32,val/n03042490/val_9487.JPEG,cliff dwelling,baseline,clean,cliff dwelling,0.9986,0.9986,1
+32,val/n03042490/val_9487.JPEG,cliff dwelling,baseline,gaussian,nail,0.4643,0.101,0
+32,val/n03042490/val_9487.JPEG,cliff dwelling,baseline,fgsm,pay-phone,0.1987,0.0,0
+32,val/n03042490/val_9487.JPEG,cliff dwelling,baseline,pgd,pay-phone,1.0,0.0,0
+32,val/n03042490/val_9487.JPEG,cliff dwelling,baseline,pgd_denoise,baboon,0.2372,0.0017,0
+32,val/n03042490/val_9487.JPEG,cliff dwelling,noise_augmented,clean,cliff dwelling,0.9979,0.9979,1
+32,val/n03042490/val_9487.JPEG,cliff dwelling,noise_augmented,gaussian,cliff dwelling,0.6018,0.6018,1
+32,val/n03042490/val_9487.JPEG,cliff dwelling,noise_augmented,fgsm,bannister,0.1506,0.0002,0
+32,val/n03042490/val_9487.JPEG,cliff dwelling,noise_augmented,pgd,pay-phone,1.0,0.0,0
+32,val/n03042490/val_9487.JPEG,cliff dwelling,noise_augmented,pgd_denoise,pay-phone,0.4882,0.001,0
+32,val/n03042490/val_9487.JPEG,cliff dwelling,adversarial,clean,cliff dwelling,0.0413,0.0413,1
+32,val/n03042490/val_9487.JPEG,cliff dwelling,adversarial,gaussian,Egyptian cat,0.04,0.0322,0
+32,val/n03042490/val_9487.JPEG,cliff dwelling,adversarial,fgsm,Egyptian cat,0.0433,0.0031,0
+32,val/n03042490/val_9487.JPEG,cliff dwelling,adversarial,pgd,Egyptian cat,0.0504,0.0014,0
+32,val/n03042490/val_9487.JPEG,cliff dwelling,adversarial,pgd_denoise,Egyptian cat,0.0394,0.0014,0
+33,val/n03085013/val_7540.JPEG,computer keyboard,baseline,clean,computer keyboard,0.7505,0.7505,1
+33,val/n03085013/val_7540.JPEG,computer keyboard,baseline,gaussian,computer keyboard,0.2764,0.2764,1
+33,val/n03085013/val_7540.JPEG,computer keyboard,baseline,fgsm,syringe,0.3121,0.0049,0
+33,val/n03085013/val_7540.JPEG,computer keyboard,baseline,pgd,remote control,1.0,0.0,0
+33,val/n03085013/val_7540.JPEG,computer keyboard,baseline,pgd_denoise,remote control,0.9938,0.0006,0
+33,val/n03085013/val_7540.JPEG,computer keyboard,noise_augmented,clean,computer keyboard,0.8683,0.8683,1
+33,val/n03085013/val_7540.JPEG,computer keyboard,noise_augmented,gaussian,computer keyboard,0.9455,0.9455,1
+33,val/n03085013/val_7540.JPEG,computer keyboard,noise_augmented,fgsm,remote control,0.3324,0.0033,0
+33,val/n03085013/val_7540.JPEG,computer keyboard,noise_augmented,pgd,remote control,1.0,0.0,0
+33,val/n03085013/val_7540.JPEG,computer keyboard,noise_augmented,pgd_denoise,remote control,1.0,0.0,0
+33,val/n03085013/val_7540.JPEG,computer keyboard,adversarial,clean,computer keyboard,0.6075,0.6075,1
+33,val/n03085013/val_7540.JPEG,computer keyboard,adversarial,gaussian,computer keyboard,0.4889,0.4889,1
+33,val/n03085013/val_7540.JPEG,computer keyboard,adversarial,fgsm,space heater,0.135,0.0859,0
+33,val/n03085013/val_7540.JPEG,computer keyboard,adversarial,pgd,space heater,0.3406,0.0357,0
+33,val/n03085013/val_7540.JPEG,computer keyboard,adversarial,pgd_denoise,space heater,0.2672,0.0548,0
+34,val/n03160309/val_3670.JPEG,dam,baseline,clean,lakeside,0.6216,0.0503,0
+34,val/n03160309/val_3670.JPEG,dam,baseline,gaussian,fountain,0.281,0.2167,0
+34,val/n03160309/val_3670.JPEG,dam,baseline,fgsm,lakeside,0.6376,0.001,0
+34,val/n03160309/val_3670.JPEG,dam,baseline,pgd,gondola,1.0,0.0,0
+34,val/n03160309/val_3670.JPEG,dam,baseline,pgd_denoise,gondola,0.9875,0.0003,0
+34,val/n03160309/val_3670.JPEG,dam,noise_augmented,clean,lakeside,0.7449,0.1421,0
+34,val/n03160309/val_3670.JPEG,dam,noise_augmented,gaussian,lakeside,0.8524,0.0543,0
+34,val/n03160309/val_3670.JPEG,dam,noise_augmented,fgsm,lakeside,0.9553,0.0002,0
+34,val/n03160309/val_3670.JPEG,dam,noise_augmented,pgd,lakeside,1.0,0.0,0
+34,val/n03160309/val_3670.JPEG,dam,noise_augmented,pgd_denoise,lakeside,0.9949,0.0002,0
+34,val/n03160309/val_3670.JPEG,dam,adversarial,clean,triumphal arch,0.1218,0.0396,0
+34,val/n03160309/val_3670.JPEG,dam,adversarial,gaussian,tractor,0.0953,0.0302,0
+34,val/n03160309/val_3670.JPEG,dam,adversarial,fgsm,tractor,0.1715,0.0022,0
+34,val/n03160309/val_3670.JPEG,dam,adversarial,pgd,jinrikisha,0.2279,0.0011,0
+34,val/n03160309/val_3670.JPEG,dam,adversarial,pgd_denoise,tractor,0.157,0.0055,0
+35,val/n03179701/val_8649.JPEG,desk,baseline,clean,desk,0.9974,0.9974,1
+35,val/n03179701/val_8649.JPEG,desk,baseline,gaussian,desk,0.2993,0.2993,1
+35,val/n03179701/val_8649.JPEG,desk,baseline,fgsm,chest,0.1248,0.0012,0
+35,val/n03179701/val_8649.JPEG,desk,baseline,pgd,birdhouse,1.0,0.0,0
+35,val/n03179701/val_8649.JPEG,desk,baseline,pgd_denoise,birdhouse,0.9916,0.0026,0
+35,val/n03179701/val_8649.JPEG,desk,noise_augmented,clean,desk,0.9983,0.9983,1
+35,val/n03179701/val_8649.JPEG,desk,noise_augmented,gaussian,desk,0.996,0.996,1
+35,val/n03179701/val_8649.JPEG,desk,noise_augmented,fgsm,pay-phone,0.9962,0.0,0
+35,val/n03179701/val_8649.JPEG,desk,noise_augmented,pgd,pay-phone,1.0,0.0,0
+35,val/n03179701/val_8649.JPEG,desk,noise_augmented,pgd_denoise,pay-phone,0.9936,0.0,0
+35,val/n03179701/val_8649.JPEG,desk,adversarial,clean,desk,0.8601,0.8601,1
+35,val/n03179701/val_8649.JPEG,desk,adversarial,gaussian,desk,0.7888,0.7888,1
+35,val/n03179701/val_8649.JPEG,desk,adversarial,fgsm,desk,0.2667,0.2667,1
+35,val/n03179701/val_8649.JPEG,desk,adversarial,pgd,iPod,0.2792,0.156,0
+35,val/n03179701/val_8649.JPEG,desk,adversarial,pgd_denoise,iPod,0.1752,0.1113,0
+36,val/n03444034/val_4527.JPEG,go-kart,baseline,clean,lawn mower,0.3972,0.2645,0
+36,val/n03444034/val_4527.JPEG,go-kart,baseline,gaussian,gasmask,0.1484,0.1237,0
+36,val/n03444034/val_4527.JPEG,go-kart,baseline,fgsm,umbrella,0.1424,0.0,0
+36,val/n03444034/val_4527.JPEG,go-kart,baseline,pgd,wok,0.9998,0.0,0
+36,val/n03444034/val_4527.JPEG,go-kart,baseline,pgd_denoise,lawn mower,0.1655,0.1467,0
+36,val/n03444034/val_4527.JPEG,go-kart,noise_augmented,clean,go-kart,0.547,0.547,1
+36,val/n03444034/val_4527.JPEG,go-kart,noise_augmented,gaussian,go-kart,0.5779,0.5779,1
+36,val/n03444034/val_4527.JPEG,go-kart,noise_augmented,fgsm,drumstick,0.174,0.0001,0
+36,val/n03444034/val_4527.JPEG,go-kart,noise_augmented,pgd,barbershop,1.0,0.0,0
+36,val/n03444034/val_4527.JPEG,go-kart,noise_augmented,pgd_denoise,go-kart,0.7353,0.7353,1
+36,val/n03444034/val_4527.JPEG,go-kart,adversarial,clean,jinrikisha,0.1694,0.0506,0
+36,val/n03444034/val_4527.JPEG,go-kart,adversarial,gaussian,jinrikisha,0.1283,0.0408,0
+36,val/n03444034/val_4527.JPEG,go-kart,adversarial,fgsm,jinrikisha,0.1068,0.0051,0
+36,val/n03444034/val_4527.JPEG,go-kart,adversarial,pgd,jinrikisha,0.0753,0.0025,0
+36,val/n03444034/val_4527.JPEG,go-kart,adversarial,pgd_denoise,koala,0.0981,0.0043,0
+37,val/n03447447/val_9800.JPEG,gondola,baseline,clean,gondola,0.9985,0.9985,1
+37,val/n03447447/val_9800.JPEG,gondola,baseline,gaussian,gondola,0.8861,0.8861,1
+37,val/n03447447/val_9800.JPEG,gondola,baseline,fgsm,fountain,0.9048,0.0,0
+37,val/n03447447/val_9800.JPEG,gondola,baseline,pgd,fountain,1.0,0.0,0
+37,val/n03447447/val_9800.JPEG,gondola,baseline,pgd_denoise,gondola,0.9679,0.9679,1
+37,val/n03447447/val_9800.JPEG,gondola,noise_augmented,clean,gondola,1.0,1.0,1
+37,val/n03447447/val_9800.JPEG,gondola,noise_augmented,gaussian,gondola,0.9999,0.9999,1
+37,val/n03447447/val_9800.JPEG,gondola,noise_augmented,fgsm,lifeboat,0.4636,0.0037,0
+37,val/n03447447/val_9800.JPEG,gondola,noise_augmented,pgd,steel arch bridge,1.0,0.0,0
+37,val/n03447447/val_9800.JPEG,gondola,noise_augmented,pgd_denoise,gondola,0.7973,0.7973,1
+37,val/n03447447/val_9800.JPEG,gondola,adversarial,clean,gondola,0.7406,0.7406,1
+37,val/n03447447/val_9800.JPEG,gondola,adversarial,gaussian,gondola,0.6349,0.6349,1
+37,val/n03447447/val_9800.JPEG,gondola,adversarial,fgsm,fountain,0.1901,0.1623,0
+37,val/n03447447/val_9800.JPEG,gondola,adversarial,pgd,fountain,0.222,0.1131,0
+37,val/n03447447/val_9800.JPEG,gondola,adversarial,pgd_denoise,freight car,0.2058,0.0982,0
+38,val/n03649909/val_9948.JPEG,lawn mower,baseline,clean,brass,0.4167,0.0017,0
+38,val/n03649909/val_9948.JPEG,lawn mower,baseline,gaussian,chain,0.5339,0.0054,0
+38,val/n03649909/val_9948.JPEG,lawn mower,baseline,fgsm,brass,0.9975,0.0,0
+38,val/n03649909/val_9948.JPEG,lawn mower,baseline,pgd,brass,1.0,0.0,0
+38,val/n03649909/val_9948.JPEG,lawn mower,baseline,pgd_denoise,brass,0.9595,0.0,0
+38,val/n03649909/val_9948.JPEG,lawn mower,noise_augmented,clean,chain,0.4512,0.0033,0
+38,val/n03649909/val_9948.JPEG,lawn mower,noise_augmented,gaussian,chain,0.3509,0.001,0
+38,val/n03649909/val_9948.JPEG,lawn mower,noise_augmented,fgsm,turnstile,0.4555,0.0,0
+38,val/n03649909/val_9948.JPEG,lawn mower,noise_augmented,pgd,brass,1.0,0.0,0
+38,val/n03649909/val_9948.JPEG,lawn mower,noise_augmented,pgd_denoise,spider web,0.9883,0.0,0
+38,val/n03649909/val_9948.JPEG,lawn mower,adversarial,clean,spider web,0.1206,0.0053,0
+38,val/n03649909/val_9948.JPEG,lawn mower,adversarial,gaussian,spider web,0.1476,0.0061,0
+38,val/n03649909/val_9948.JPEG,lawn mower,adversarial,fgsm,spider web,0.1499,0.0011,0
+38,val/n03649909/val_9948.JPEG,lawn mower,adversarial,pgd,brass,0.2139,0.0006,0
+38,val/n03649909/val_9948.JPEG,lawn mower,adversarial,pgd_denoise,brass,0.1644,0.0009,0
+39,val/n03706229/val_1377.JPEG,magnetic compass,baseline,clean,scorpion,0.1603,0.0266,0
+39,val/n03706229/val_1377.JPEG,magnetic compass,baseline,gaussian,scorpion,0.6993,0.0008,0
+39,val/n03706229/val_1377.JPEG,magnetic compass,baseline,fgsm,scorpion,0.2795,0.0,0
+39,val/n03706229/val_1377.JPEG,magnetic compass,baseline,pgd,scorpion,1.0,0.0,0
+39,val/n03706229/val_1377.JPEG,magnetic compass,baseline,pgd_denoise,scorpion,0.7783,0.0,0
+39,val/n03706229/val_1377.JPEG,magnetic compass,noise_augmented,clean,centipede,0.195,0.0063,0
+39,val/n03706229/val_1377.JPEG,magnetic compass,noise_augmented,gaussian,centipede,0.1615,0.0039,0
+39,val/n03706229/val_1377.JPEG,magnetic compass,noise_augmented,fgsm,centipede,0.2843,0.0,0
+39,val/n03706229/val_1377.JPEG,magnetic compass,noise_augmented,pgd,centipede,1.0,0.0,0
+39,val/n03706229/val_1377.JPEG,magnetic compass,noise_augmented,pgd_denoise,centipede,0.9811,0.0,0
+39,val/n03706229/val_1377.JPEG,magnetic compass,adversarial,clean,drumstick,0.1149,0.0349,0
+39,val/n03706229/val_1377.JPEG,magnetic compass,adversarial,gaussian,drumstick,0.0708,0.0412,0
+39,val/n03706229/val_1377.JPEG,magnetic compass,adversarial,fgsm,scorpion,0.1164,0.0011,0
+39,val/n03706229/val_1377.JPEG,magnetic compass,adversarial,pgd,volleyball,0.1848,0.0005,0
+39,val/n03706229/val_1377.JPEG,magnetic compass,adversarial,pgd_denoise,volleyball,0.0705,0.001,0
+40,val/n03930313/val_2680.JPEG,picket fence,baseline,clean,picket fence,0.9674,0.9674,1
+40,val/n03930313/val_2680.JPEG,picket fence,baseline,gaussian,teddy,0.8405,0.0096,0
+40,val/n03930313/val_2680.JPEG,picket fence,baseline,fgsm,teddy,0.922,0.0001,0
+40,val/n03930313/val_2680.JPEG,picket fence,baseline,pgd,teddy,1.0,0.0,0
+40,val/n03930313/val_2680.JPEG,picket fence,baseline,pgd_denoise,teddy,0.8441,0.0101,0
+40,val/n03930313/val_2680.JPEG,picket fence,noise_augmented,clean,picket fence,0.5462,0.5462,1
+40,val/n03930313/val_2680.JPEG,picket fence,noise_augmented,gaussian,picket fence,0.2138,0.2138,1
+40,val/n03930313/val_2680.JPEG,picket fence,noise_augmented,fgsm,pop bottle,0.2229,0.0,0
+40,val/n03930313/val_2680.JPEG,picket fence,noise_augmented,pgd,pop bottle,1.0,0.0,0
+40,val/n03930313/val_2680.JPEG,picket fence,noise_augmented,pgd_denoise,pop bottle,0.4683,0.0036,0
+40,val/n03930313/val_2680.JPEG,picket fence,adversarial,clean,vestment,0.1135,0.0411,0
+40,val/n03930313/val_2680.JPEG,picket fence,adversarial,gaussian,vestment,0.1226,0.0378,0
+40,val/n03930313/val_2680.JPEG,picket fence,adversarial,fgsm,vestment,0.1246,0.0047,0
+40,val/n03930313/val_2680.JPEG,picket fence,adversarial,pgd,vestment,0.121,0.0025,0
+40,val/n03930313/val_2680.JPEG,picket fence,adversarial,pgd_denoise,banana,0.0683,0.0055,0
+41,val/n04008634/val_145.JPEG,projectile,baseline,clean,projectile,0.9875,0.9875,1
+41,val/n04008634/val_145.JPEG,projectile,baseline,gaussian,acorn,0.2753,0.1757,0
+41,val/n04008634/val_145.JPEG,projectile,baseline,fgsm,centipede,0.4128,0.0,0
+41,val/n04008634/val_145.JPEG,projectile,baseline,pgd,sombrero,1.0,0.0,0
+41,val/n04008634/val_145.JPEG,projectile,baseline,pgd_denoise,acorn,0.4176,0.0191,0
+41,val/n04008634/val_145.JPEG,projectile,noise_augmented,clean,potter's wheel,0.6872,0.1844,0
+41,val/n04008634/val_145.JPEG,projectile,noise_augmented,gaussian,projectile,0.519,0.519,1
+41,val/n04008634/val_145.JPEG,projectile,noise_augmented,fgsm,potter's wheel,1.0,0.0,0
+41,val/n04008634/val_145.JPEG,projectile,noise_augmented,pgd,potter's wheel,1.0,0.0,0
+41,val/n04008634/val_145.JPEG,projectile,noise_augmented,pgd_denoise,potter's wheel,0.9998,0.0,0
+41,val/n04008634/val_145.JPEG,projectile,adversarial,clean,cannon,0.3744,0.247,0
+41,val/n04008634/val_145.JPEG,projectile,adversarial,gaussian,cannon,0.3456,0.0917,0
+41,val/n04008634/val_145.JPEG,projectile,adversarial,fgsm,koala,0.1176,0.0047,0
+41,val/n04008634/val_145.JPEG,projectile,adversarial,pgd,koala,0.1649,0.0019,0
+41,val/n04008634/val_145.JPEG,projectile,adversarial,pgd_denoise,koala,0.1205,0.0016,0
+42,val/n04067472/val_5040.JPEG,reel,baseline,clean,beer bottle,0.4641,0.0001,0
+42,val/n04067472/val_5040.JPEG,reel,baseline,gaussian,altar,0.3992,0.0001,0
+42,val/n04067472/val_5040.JPEG,reel,baseline,fgsm,beer bottle,0.7651,0.0,0
+42,val/n04067472/val_5040.JPEG,reel,baseline,pgd,beer bottle,0.9968,0.0,0
+42,val/n04067472/val_5040.JPEG,reel,baseline,pgd_denoise,pop bottle,0.4259,0.0005,0
+42,val/n04067472/val_5040.JPEG,reel,noise_augmented,clean,pop bottle,0.2453,0.0005,0
+42,val/n04067472/val_5040.JPEG,reel,noise_augmented,gaussian,pop bottle,0.5507,0.0002,0
+42,val/n04067472/val_5040.JPEG,reel,noise_augmented,fgsm,beer bottle,0.9543,0.0,0
+42,val/n04067472/val_5040.JPEG,reel,noise_augmented,pgd,beer bottle,1.0,0.0,0
+42,val/n04067472/val_5040.JPEG,reel,noise_augmented,pgd_denoise,beer bottle,0.7119,0.0,0
+42,val/n04067472/val_5040.JPEG,reel,adversarial,clean,scoreboard,0.2451,0.0025,0
+42,val/n04067472/val_5040.JPEG,reel,adversarial,gaussian,scoreboard,0.2664,0.0028,0
+42,val/n04067472/val_5040.JPEG,reel,adversarial,fgsm,scoreboard,0.4433,0.0002,0
+42,val/n04067472/val_5040.JPEG,reel,adversarial,pgd,scoreboard,0.6434,0.0001,0
+42,val/n04067472/val_5040.JPEG,reel,adversarial,pgd_denoise,barbershop,0.1705,0.0007,0
+43,val/n04074963/val_5812.JPEG,remote control,baseline,clean,remote control,0.9692,0.9692,1
+43,val/n04074963/val_5812.JPEG,remote control,baseline,gaussian,remote control,0.9174,0.9174,1
+43,val/n04074963/val_5812.JPEG,remote control,baseline,fgsm,CD player,0.5587,0.0759,0
+43,val/n04074963/val_5812.JPEG,remote control,baseline,pgd,parking meter,1.0,0.0,0
+43,val/n04074963/val_5812.JPEG,remote control,baseline,pgd_denoise,remote control,0.998,0.998,1
+43,val/n04074963/val_5812.JPEG,remote control,noise_augmented,clean,remote control,0.9998,0.9998,1
+43,val/n04074963/val_5812.JPEG,remote control,noise_augmented,gaussian,remote control,1.0,1.0,1
+43,val/n04074963/val_5812.JPEG,remote control,noise_augmented,fgsm,magnetic compass,0.4625,0.0026,0
+43,val/n04074963/val_5812.JPEG,remote control,noise_augmented,pgd,sports car,1.0,0.0,0
+43,val/n04074963/val_5812.JPEG,remote control,noise_augmented,pgd_denoise,remote control,1.0,1.0,1
+43,val/n04074963/val_5812.JPEG,remote control,adversarial,clean,remote control,0.9553,0.9553,1
+43,val/n04074963/val_5812.JPEG,remote control,adversarial,gaussian,remote control,0.9065,0.9065,1
+43,val/n04074963/val_5812.JPEG,remote control,adversarial,fgsm,remote control,0.4244,0.4244,1
+43,val/n04074963/val_5812.JPEG,remote control,adversarial,pgd,CD player,0.649,0.2291,0
+43,val/n04074963/val_5812.JPEG,remote control,adversarial,pgd_denoise,remote control,0.5073,0.5073,1
+44,val/n04118538/val_5119.JPEG,rugby ball,baseline,clean,rugby ball,1.0,1.0,1
+44,val/n04118538/val_5119.JPEG,rugby ball,baseline,gaussian,rugby ball,0.9245,0.9245,1
+44,val/n04118538/val_5119.JPEG,rugby ball,baseline,fgsm,teddy,0.4912,0.0068,0
+44,val/n04118538/val_5119.JPEG,rugby ball,baseline,pgd,torch,1.0,0.0,0
+44,val/n04118538/val_5119.JPEG,rugby ball,baseline,pgd_denoise,rugby ball,0.9397,0.9397,1
+44,val/n04118538/val_5119.JPEG,rugby ball,noise_augmented,clean,rugby ball,1.0,1.0,1
+44,val/n04118538/val_5119.JPEG,rugby ball,noise_augmented,gaussian,rugby ball,0.9999,0.9999,1
+44,val/n04118538/val_5119.JPEG,rugby ball,noise_augmented,fgsm,volleyball,0.6349,0.0084,0
+44,val/n04118538/val_5119.JPEG,rugby ball,noise_augmented,pgd,volleyball,1.0,0.0,0
+44,val/n04118538/val_5119.JPEG,rugby ball,noise_augmented,pgd_denoise,rugby ball,0.9998,0.9998,1
+44,val/n04118538/val_5119.JPEG,rugby ball,adversarial,clean,rugby ball,0.972,0.972,1
+44,val/n04118538/val_5119.JPEG,rugby ball,adversarial,gaussian,rugby ball,0.9649,0.9649,1
+44,val/n04118538/val_5119.JPEG,rugby ball,adversarial,fgsm,rugby ball,0.6705,0.6705,1
+44,val/n04118538/val_5119.JPEG,rugby ball,adversarial,pgd,rugby ball,0.4535,0.4535,1
+44,val/n04118538/val_5119.JPEG,rugby ball,adversarial,pgd_denoise,rugby ball,0.418,0.418,1
+45,val/n04259630/val_1925.JPEG,sombrero,baseline,clean,kimono,0.3349,0.0018,0
+45,val/n04259630/val_1925.JPEG,sombrero,baseline,gaussian,kimono,0.9756,0.0047,0
+45,val/n04259630/val_1925.JPEG,sombrero,baseline,fgsm,kimono,0.7889,0.0001,0
+45,val/n04259630/val_1925.JPEG,sombrero,baseline,pgd,refrigerator,1.0,0.0,0
+45,val/n04259630/val_1925.JPEG,sombrero,baseline,pgd_denoise,refrigerator,0.9452,0.0,0
+45,val/n04259630/val_1925.JPEG,sombrero,noise_augmented,clean,pay-phone,0.3691,0.0042,0
+45,val/n04259630/val_1925.JPEG,sombrero,noise_augmented,gaussian,kimono,0.6089,0.0248,0
+45,val/n04259630/val_1925.JPEG,sombrero,noise_augmented,fgsm,pay-phone,0.9946,0.0,0
+45,val/n04259630/val_1925.JPEG,sombrero,noise_augmented,pgd,pay-phone,1.0,0.0,0
+45,val/n04259630/val_1925.JPEG,sombrero,noise_augmented,pgd_denoise,pay-phone,1.0,0.0,0
+45,val/n04259630/val_1925.JPEG,sombrero,adversarial,clean,kimono,0.1736,0.0184,0
+45,val/n04259630/val_1925.JPEG,sombrero,adversarial,gaussian,kimono,0.2375,0.017,0
+45,val/n04259630/val_1925.JPEG,sombrero,adversarial,fgsm,kimono,0.2756,0.0052,0
+45,val/n04259630/val_1925.JPEG,sombrero,adversarial,pgd,kimono,0.478,0.0028,0
+45,val/n04259630/val_1925.JPEG,sombrero,adversarial,pgd_denoise,kimono,0.1524,0.005,0
+46,val/n04265275/val_3117.JPEG,space heater,baseline,clean,chest,0.8898,0.0116,0
+46,val/n04265275/val_3117.JPEG,space heater,baseline,gaussian,chest,0.5441,0.0248,0
+46,val/n04265275/val_3117.JPEG,space heater,baseline,fgsm,chest,0.998,0.0,0
+46,val/n04265275/val_3117.JPEG,space heater,baseline,pgd,chest,1.0,0.0,0
+46,val/n04265275/val_3117.JPEG,space heater,baseline,pgd_denoise,chest,0.9987,0.0,0
+46,val/n04265275/val_3117.JPEG,space heater,noise_augmented,clean,chest,0.9071,0.0122,0
+46,val/n04265275/val_3117.JPEG,space heater,noise_augmented,gaussian,chest,0.9182,0.0047,0
+46,val/n04265275/val_3117.JPEG,space heater,noise_augmented,fgsm,chest,0.9998,0.0,0
+46,val/n04265275/val_3117.JPEG,space heater,noise_augmented,pgd,chest,1.0,0.0,0
+46,val/n04265275/val_3117.JPEG,space heater,noise_augmented,pgd_denoise,chest,1.0,0.0,0
+46,val/n04265275/val_3117.JPEG,space heater,adversarial,clean,chest,0.7265,0.01,0
+46,val/n04265275/val_3117.JPEG,space heater,adversarial,gaussian,chest,0.6465,0.0081,0
+46,val/n04265275/val_3117.JPEG,space heater,adversarial,fgsm,chest,0.8107,0.0014,0
+46,val/n04265275/val_3117.JPEG,space heater,adversarial,pgd,chest,0.9409,0.0006,0
+46,val/n04265275/val_3117.JPEG,space heater,adversarial,pgd_denoise,chest,0.8816,0.0018,0
+47,val/n04275548/val_8102.JPEG,spider web,baseline,clean,spider web,0.7338,0.7338,1
+47,val/n04275548/val_8102.JPEG,spider web,baseline,gaussian,sea cucumber,0.915,0.0002,0
+47,val/n04275548/val_8102.JPEG,spider web,baseline,fgsm,sea cucumber,0.2069,0.0,0
+47,val/n04275548/val_8102.JPEG,spider web,baseline,pgd,American alligator,1.0,0.0,0
+47,val/n04275548/val_8102.JPEG,spider web,baseline,pgd_denoise,American alligator,0.9635,0.0002,0
+47,val/n04275548/val_8102.JPEG,spider web,noise_augmented,clean,spider web,0.933,0.933,1
+47,val/n04275548/val_8102.JPEG,spider web,noise_augmented,gaussian,American alligator,0.5006,0.4539,0
+47,val/n04275548/val_8102.JPEG,spider web,noise_augmented,fgsm,dam,0.471,0.0001,0
+47,val/n04275548/val_8102.JPEG,spider web,noise_augmented,pgd,goose,1.0,0.0,0
+47,val/n04275548/val_8102.JPEG,spider web,noise_augmented,pgd_denoise,lion,0.6236,0.0,0
+47,val/n04275548/val_8102.JPEG,spider web,adversarial,clean,sea cucumber,0.1408,0.0544,0
+47,val/n04275548/val_8102.JPEG,spider web,adversarial,gaussian,sea cucumber,0.1633,0.0542,0
+47,val/n04275548/val_8102.JPEG,spider web,adversarial,fgsm,sea cucumber,0.1972,0.0117,0
+47,val/n04275548/val_8102.JPEG,spider web,adversarial,pgd,sea cucumber,0.2814,0.0068,0
+47,val/n04275548/val_8102.JPEG,spider web,adversarial,pgd_denoise,sea cucumber,0.2269,0.0106,0
+48,val/n04311004/val_9226.JPEG,steel arch bridge,baseline,clean,crane,0.4751,0.3108,0
+48,val/n04311004/val_9226.JPEG,steel arch bridge,baseline,gaussian,lampshade,0.8504,0.0074,0
+48,val/n04311004/val_9226.JPEG,steel arch bridge,baseline,fgsm,scorpion,0.7644,0.0,0
+48,val/n04311004/val_9226.JPEG,steel arch bridge,baseline,pgd,lampshade,1.0,0.0,0
+48,val/n04311004/val_9226.JPEG,steel arch bridge,baseline,pgd_denoise,lampshade,0.9998,0.0,0
+48,val/n04311004/val_9226.JPEG,steel arch bridge,noise_augmented,clean,steel arch bridge,0.9582,0.9582,1
+48,val/n04311004/val_9226.JPEG,steel arch bridge,noise_augmented,gaussian,steel arch bridge,0.9884,0.9884,1
+48,val/n04311004/val_9226.JPEG,steel arch bridge,noise_augmented,fgsm,crane,0.9997,0.0,0
+48,val/n04311004/val_9226.JPEG,steel arch bridge,noise_augmented,pgd,crane,1.0,0.0,0
+48,val/n04311004/val_9226.JPEG,steel arch bridge,noise_augmented,pgd_denoise,crane,0.9998,0.0,0
+48,val/n04311004/val_9226.JPEG,steel arch bridge,adversarial,clean,steel arch bridge,0.3157,0.3157,1
+48,val/n04311004/val_9226.JPEG,steel arch bridge,adversarial,gaussian,steel arch bridge,0.2415,0.2415,1
+48,val/n04311004/val_9226.JPEG,steel arch bridge,adversarial,fgsm,banana,0.1977,0.0073,0
+48,val/n04311004/val_9226.JPEG,steel arch bridge,adversarial,pgd,banana,0.3084,0.0031,0
+48,val/n04311004/val_9226.JPEG,steel arch bridge,adversarial,pgd_denoise,banana,0.2776,0.0009,0
+49,val/n04456115/val_5378.JPEG,torch,baseline,clean,torch,0.9995,0.9995,1
+49,val/n04456115/val_5378.JPEG,torch,baseline,gaussian,torch,0.8766,0.8766,1
+49,val/n04456115/val_5378.JPEG,torch,baseline,fgsm,candle,0.99,0.005,0
+49,val/n04456115/val_5378.JPEG,torch,baseline,pgd,candle,1.0,0.0,0
+49,val/n04456115/val_5378.JPEG,torch,baseline,pgd_denoise,torch,0.8697,0.8697,1
+49,val/n04456115/val_5378.JPEG,torch,noise_augmented,clean,torch,0.9996,0.9996,1
+49,val/n04456115/val_5378.JPEG,torch,noise_augmented,gaussian,torch,0.9883,0.9883,1
+49,val/n04456115/val_5378.JPEG,torch,noise_augmented,fgsm,punching bag,0.8358,0.0003,0
+49,val/n04456115/val_5378.JPEG,torch,noise_augmented,pgd,punching bag,1.0,0.0,0
+49,val/n04456115/val_5378.JPEG,torch,noise_augmented,pgd_denoise,torch,0.5291,0.5291,1
+49,val/n04456115/val_5378.JPEG,torch,adversarial,clean,torch,0.9149,0.9149,1
+49,val/n04456115/val_5378.JPEG,torch,adversarial,gaussian,torch,0.809,0.809,1
+49,val/n04456115/val_5378.JPEG,torch,adversarial,fgsm,torch,0.1612,0.1612,1
+49,val/n04456115/val_5378.JPEG,torch,adversarial,pgd,torch,0.0694,0.0694,1
+49,val/n04456115/val_5378.JPEG,torch,adversarial,pgd_denoise,torch,0.1558,0.1558,1
+50,val/n04487081/val_273.JPEG,trolleybus,baseline,clean,trolleybus,0.7405,0.7405,1
+50,val/n04487081/val_273.JPEG,trolleybus,baseline,gaussian,trolleybus,0.5253,0.5253,1
+50,val/n04487081/val_273.JPEG,trolleybus,baseline,fgsm,tractor,0.956,0.0001,0
+50,val/n04487081/val_273.JPEG,trolleybus,baseline,pgd,tractor,1.0,0.0,0
+50,val/n04487081/val_273.JPEG,trolleybus,baseline,pgd_denoise,tractor,0.6232,0.0007,0
+50,val/n04487081/val_273.JPEG,trolleybus,noise_augmented,clean,trolleybus,0.9024,0.9024,1
+50,val/n04487081/val_273.JPEG,trolleybus,noise_augmented,gaussian,trolleybus,0.8278,0.8278,1
+50,val/n04487081/val_273.JPEG,trolleybus,noise_augmented,fgsm,umbrella,0.645,0.0,0
+50,val/n04487081/val_273.JPEG,trolleybus,noise_augmented,pgd,jinrikisha,1.0,0.0,0
+50,val/n04487081/val_273.JPEG,trolleybus,noise_augmented,pgd_denoise,jinrikisha,0.9785,0.0,0
+50,val/n04487081/val_273.JPEG,trolleybus,adversarial,clean,trolleybus,0.2565,0.2565,1
+50,val/n04487081/val_273.JPEG,trolleybus,adversarial,gaussian,jinrikisha,0.2459,0.2287,0
+50,val/n04487081/val_273.JPEG,trolleybus,adversarial,fgsm,jinrikisha,0.4003,0.0125,0
+50,val/n04487081/val_273.JPEG,trolleybus,adversarial,pgd,jinrikisha,0.6076,0.0065,0
+50,val/n04487081/val_273.JPEG,trolleybus,adversarial,pgd_denoise,tractor,0.319,0.0305,0
+51,val/n04507155/val_8522.JPEG,umbrella,baseline,clean,umbrella,0.9708,0.9708,1
+51,val/n04507155/val_8522.JPEG,umbrella,baseline,gaussian,birdhouse,0.5114,0.2763,0
+51,val/n04507155/val_8522.JPEG,umbrella,baseline,fgsm,birdhouse,0.5749,0.0075,0
+51,val/n04507155/val_8522.JPEG,umbrella,baseline,pgd,birdhouse,1.0,0.0,0
+51,val/n04507155/val_8522.JPEG,umbrella,baseline,pgd_denoise,birdhouse,0.9825,0.01,0
+51,val/n04507155/val_8522.JPEG,umbrella,noise_augmented,clean,umbrella,0.9783,0.9783,1
+51,val/n04507155/val_8522.JPEG,umbrella,noise_augmented,gaussian,umbrella,0.9605,0.9605,1
+51,val/n04507155/val_8522.JPEG,umbrella,noise_augmented,fgsm,cliff dwelling,0.4445,0.0003,0
+51,val/n04507155/val_8522.JPEG,umbrella,noise_augmented,pgd,remote control,1.0,0.0,0
+51,val/n04507155/val_8522.JPEG,umbrella,noise_augmented,pgd_denoise,computer keyboard,0.805,0.0004,0
+51,val/n04507155/val_8522.JPEG,umbrella,adversarial,clean,umbrella,0.1639,0.1639,1
+51,val/n04507155/val_8522.JPEG,umbrella,adversarial,gaussian,umbrella,0.152,0.152,1
+51,val/n04507155/val_8522.JPEG,umbrella,adversarial,fgsm,teddy,0.1321,0.0117,0
+51,val/n04507155/val_8522.JPEG,umbrella,adversarial,pgd,teddy,0.2088,0.0059,0
+51,val/n04507155/val_8522.JPEG,umbrella,adversarial,pgd_denoise,teddy,0.1704,0.0067,0
+52,val/n04562935/val_644.JPEG,water tower,baseline,clean,barn,0.7003,0.0033,0
+52,val/n04562935/val_644.JPEG,water tower,baseline,gaussian,birdhouse,0.2882,0.0071,0
+52,val/n04562935/val_644.JPEG,water tower,baseline,fgsm,barn,0.9883,0.0,0
+52,val/n04562935/val_644.JPEG,water tower,baseline,pgd,barn,1.0,0.0,0
+52,val/n04562935/val_644.JPEG,water tower,baseline,pgd_denoise,barn,0.858,0.0,0
+52,val/n04562935/val_644.JPEG,water tower,noise_augmented,clean,barn,0.587,0.0004,0
+52,val/n04562935/val_644.JPEG,water tower,noise_augmented,gaussian,beacon,0.2363,0.024,0
+52,val/n04562935/val_644.JPEG,water tower,noise_augmented,fgsm,barn,1.0,0.0,0
+52,val/n04562935/val_644.JPEG,water tower,noise_augmented,pgd,barn,1.0,0.0,0
+52,val/n04562935/val_644.JPEG,water tower,noise_augmented,pgd_denoise,barn,0.963,0.0,0
+52,val/n04562935/val_644.JPEG,water tower,adversarial,clean,military uniform,0.1581,0.0301,0
+52,val/n04562935/val_644.JPEG,water tower,adversarial,gaussian,military uniform,0.1954,0.0247,0
+52,val/n04562935/val_644.JPEG,water tower,adversarial,fgsm,military uniform,0.2968,0.0016,0
+52,val/n04562935/val_644.JPEG,water tower,adversarial,pgd,military uniform,0.3845,0.0006,0
+52,val/n04562935/val_644.JPEG,water tower,adversarial,pgd_denoise,gasmask,0.2361,0.0004,0
+53,val/n07695742/val_5039.JPEG,pretzel,baseline,clean,espresso,0.5557,0.0488,0
+53,val/n07695742/val_5039.JPEG,pretzel,baseline,gaussian,guinea pig,0.3326,0.1204,0
+53,val/n07695742/val_5039.JPEG,pretzel,baseline,fgsm,espresso,0.5056,0.0014,0
+53,val/n07695742/val_5039.JPEG,pretzel,baseline,pgd,plate,0.9999,0.0,0
+53,val/n07695742/val_5039.JPEG,pretzel,baseline,pgd_denoise,plate,0.6029,0.0097,0
+53,val/n07695742/val_5039.JPEG,pretzel,noise_augmented,clean,pretzel,0.732,0.732,1
+53,val/n07695742/val_5039.JPEG,pretzel,noise_augmented,gaussian,pretzel,0.5425,0.5425,1
+53,val/n07695742/val_5039.JPEG,pretzel,noise_augmented,fgsm,mashed potato,0.4351,0.0113,0
+53,val/n07695742/val_5039.JPEG,pretzel,noise_augmented,pgd,mashed potato,0.9998,0.0,0
+53,val/n07695742/val_5039.JPEG,pretzel,noise_augmented,pgd_denoise,mashed potato,0.3287,0.043,0
+53,val/n07695742/val_5039.JPEG,pretzel,adversarial,clean,pretzel,0.2971,0.2971,1
+53,val/n07695742/val_5039.JPEG,pretzel,adversarial,gaussian,pretzel,0.2727,0.2727,1
+53,val/n07695742/val_5039.JPEG,pretzel,adversarial,fgsm,plate,0.3044,0.0879,0
+53,val/n07695742/val_5039.JPEG,pretzel,adversarial,pgd,plate,0.3542,0.0658,0
+53,val/n07695742/val_5039.JPEG,pretzel,adversarial,pgd_denoise,espresso,0.2923,0.1162,0
+54,val/n07711569/val_8444.JPEG,mashed potato,baseline,clean,mashed potato,0.4949,0.4949,1
+54,val/n07711569/val_8444.JPEG,mashed potato,baseline,gaussian,cockroach,0.3757,0.0101,0
+54,val/n07711569/val_8444.JPEG,mashed potato,baseline,fgsm,cockroach,0.5101,0.0001,0
+54,val/n07711569/val_8444.JPEG,mashed potato,baseline,pgd,ladybug,1.0,0.0,0
+54,val/n07711569/val_8444.JPEG,mashed potato,baseline,pgd_denoise,ladybug,0.5962,0.0031,0
+54,val/n07711569/val_8444.JPEG,mashed potato,noise_augmented,clean,mashed potato,0.4726,0.4726,1
+54,val/n07711569/val_8444.JPEG,mashed potato,noise_augmented,gaussian,cockroach,0.4005,0.1367,0
+54,val/n07711569/val_8444.JPEG,mashed potato,noise_augmented,fgsm,ladybug,0.9314,0.0,0
+54,val/n07711569/val_8444.JPEG,mashed potato,noise_augmented,pgd,ladybug,1.0,0.0,0
+54,val/n07711569/val_8444.JPEG,mashed potato,noise_augmented,pgd_denoise,ladybug,0.9485,0.0,0
+54,val/n07711569/val_8444.JPEG,mashed potato,adversarial,clean,centipede,0.2148,0.0547,0
+54,val/n07711569/val_8444.JPEG,mashed potato,adversarial,gaussian,centipede,0.2215,0.0739,0
+54,val/n07711569/val_8444.JPEG,mashed potato,adversarial,fgsm,centipede,0.6205,0.0013,0
+54,val/n07711569/val_8444.JPEG,mashed potato,adversarial,pgd,centipede,0.858,0.0004,0
+54,val/n07711569/val_8444.JPEG,mashed potato,adversarial,pgd_denoise,centipede,0.7753,0.0008,0
+55,val/n07734744/val_7731.JPEG,mushroom,baseline,clean,mushroom,0.9631,0.9631,1
+55,val/n07734744/val_7731.JPEG,mushroom,baseline,gaussian,mushroom,0.5937,0.5937,1
+55,val/n07734744/val_7731.JPEG,mushroom,baseline,fgsm,Chihuahua,0.3706,0.0001,0
+55,val/n07734744/val_7731.JPEG,mushroom,baseline,pgd,Chihuahua,1.0,0.0,0
+55,val/n07734744/val_7731.JPEG,mushroom,baseline,pgd_denoise,acorn,0.2707,0.1065,0
+55,val/n07734744/val_7731.JPEG,mushroom,noise_augmented,clean,mushroom,0.9755,0.9755,1
+55,val/n07734744/val_7731.JPEG,mushroom,noise_augmented,gaussian,mushroom,0.999,0.999,1
+55,val/n07734744/val_7731.JPEG,mushroom,noise_augmented,fgsm,snail,0.1716,0.0009,0
+55,val/n07734744/val_7731.JPEG,mushroom,noise_augmented,pgd,snail,1.0,0.0,0
+55,val/n07734744/val_7731.JPEG,mushroom,noise_augmented,pgd_denoise,snail,0.9999,0.0,0
+55,val/n07734744/val_7731.JPEG,mushroom,adversarial,clean,mushroom,0.3826,0.3826,1
+55,val/n07734744/val_7731.JPEG,mushroom,adversarial,gaussian,mushroom,0.3172,0.3172,1
+55,val/n07734744/val_7731.JPEG,mushroom,adversarial,fgsm,military uniform,0.0343,0.0193,0
+55,val/n07734744/val_7731.JPEG,mushroom,adversarial,pgd,military uniform,0.0488,0.0094,0
+55,val/n07734744/val_7731.JPEG,mushroom,adversarial,pgd_denoise,orangutan,0.0629,0.0219,0
+56,val/n07753592/val_2849.JPEG,banana,baseline,clean,banana,0.9621,0.9621,1
+56,val/n07753592/val_2849.JPEG,banana,baseline,gaussian,syringe,0.6274,0.0368,0
+56,val/n07753592/val_2849.JPEG,banana,baseline,fgsm,syringe,0.5134,0.0,0
+56,val/n07753592/val_2849.JPEG,banana,baseline,pgd,chest,1.0,0.0,0
+56,val/n07753592/val_2849.JPEG,banana,baseline,pgd_denoise,chest,0.8817,0.0005,0
+56,val/n07753592/val_2849.JPEG,banana,noise_augmented,clean,banana,0.9997,0.9997,1
+56,val/n07753592/val_2849.JPEG,banana,noise_augmented,gaussian,banana,0.9864,0.9864,1
+56,val/n07753592/val_2849.JPEG,banana,noise_augmented,fgsm,drumstick,0.3879,0.0023,0
+56,val/n07753592/val_2849.JPEG,banana,noise_augmented,pgd,wooden spoon,1.0,0.0,0
+56,val/n07753592/val_2849.JPEG,banana,noise_augmented,pgd_denoise,wooden spoon,0.5385,0.0,0
+56,val/n07753592/val_2849.JPEG,banana,adversarial,clean,banana,0.3597,0.3597,1
+56,val/n07753592/val_2849.JPEG,banana,adversarial,gaussian,banana,0.2377,0.2377,1
+56,val/n07753592/val_2849.JPEG,banana,adversarial,fgsm,chest,0.0907,0.0273,0
+56,val/n07753592/val_2849.JPEG,banana,adversarial,pgd,seashore,0.1536,0.0114,0
+56,val/n07753592/val_2849.JPEG,banana,adversarial,pgd_denoise,seashore,0.1591,0.0207,0
+57,val/n07768694/val_4340.JPEG,pomegranate,baseline,clean,pomegranate,0.9997,0.9997,1
+57,val/n07768694/val_4340.JPEG,pomegranate,baseline,gaussian,pomegranate,0.9995,0.9995,1
+57,val/n07768694/val_4340.JPEG,pomegranate,baseline,fgsm,pomegranate,0.5264,0.5264,1
+57,val/n07768694/val_4340.JPEG,pomegranate,baseline,pgd,ladybug,1.0,0.0,0
+57,val/n07768694/val_4340.JPEG,pomegranate,baseline,pgd_denoise,ladybug,0.6878,0.3122,0
+57,val/n07768694/val_4340.JPEG,pomegranate,noise_augmented,clean,pomegranate,0.9999,0.9999,1
+57,val/n07768694/val_4340.JPEG,pomegranate,noise_augmented,gaussian,pomegranate,0.9992,0.9992,1
+57,val/n07768694/val_4340.JPEG,pomegranate,noise_augmented,fgsm,banana,0.6398,0.0133,0
+57,val/n07768694/val_4340.JPEG,pomegranate,noise_augmented,pgd,abacus,1.0,0.0,0
+57,val/n07768694/val_4340.JPEG,pomegranate,noise_augmented,pgd_denoise,abacus,0.9869,0.0055,0
+57,val/n07768694/val_4340.JPEG,pomegranate,adversarial,clean,pomegranate,0.9045,0.9045,1
+57,val/n07768694/val_4340.JPEG,pomegranate,adversarial,gaussian,pomegranate,0.8466,0.8466,1
+57,val/n07768694/val_4340.JPEG,pomegranate,adversarial,fgsm,pomegranate,0.3663,0.3663,1
+57,val/n07768694/val_4340.JPEG,pomegranate,adversarial,pgd,pomegranate,0.2688,0.2688,1
+57,val/n07768694/val_4340.JPEG,pomegranate,adversarial,pgd_denoise,pomegranate,0.4024,0.4024,1
+58,val/n07871810/val_2911.JPEG,meat loaf,baseline,clean,ice cream,0.4699,0.0244,0
+58,val/n07871810/val_2911.JPEG,meat loaf,baseline,gaussian,guinea pig,0.7538,0.0257,0
+58,val/n07871810/val_2911.JPEG,meat loaf,baseline,fgsm,teddy,0.3786,0.0001,0
+58,val/n07871810/val_2911.JPEG,meat loaf,baseline,pgd,ice cream,0.9976,0.0,0
+58,val/n07871810/val_2911.JPEG,meat loaf,baseline,pgd_denoise,ice cream,0.9962,0.0,0
+58,val/n07871810/val_2911.JPEG,meat loaf,noise_augmented,clean,guinea pig,0.3762,0.0129,0
+58,val/n07871810/val_2911.JPEG,meat loaf,noise_augmented,gaussian,mashed potato,0.5069,0.0358,0
+58,val/n07871810/val_2911.JPEG,meat loaf,noise_augmented,fgsm,guinea pig,0.9998,0.0,0
+58,val/n07871810/val_2911.JPEG,meat loaf,noise_augmented,pgd,guinea pig,1.0,0.0,0
+58,val/n07871810/val_2911.JPEG,meat loaf,noise_augmented,pgd_denoise,guinea pig,0.9973,0.0,0
+58,val/n07871810/val_2911.JPEG,meat loaf,adversarial,clean,mashed potato,0.2883,0.1924,0
+58,val/n07871810/val_2911.JPEG,meat loaf,adversarial,gaussian,mashed potato,0.2874,0.2595,0
+58,val/n07871810/val_2911.JPEG,meat loaf,adversarial,fgsm,ice cream,0.3837,0.0396,0
+58,val/n07871810/val_2911.JPEG,meat loaf,adversarial,pgd,ice cream,0.4997,0.026,0
+58,val/n07871810/val_2911.JPEG,meat loaf,adversarial,pgd_denoise,ice cream,0.3639,0.041,0
+59,val/n07873807/val_3070.JPEG,pizza,baseline,clean,meat loaf,0.5487,0.3248,0
+59,val/n07873807/val_3070.JPEG,pizza,baseline,gaussian,meat loaf,0.3139,0.3105,0
+59,val/n07873807/val_3070.JPEG,pizza,baseline,fgsm,cauliflower,0.5155,0.0,0
+59,val/n07873807/val_3070.JPEG,pizza,baseline,pgd,cauliflower,1.0,0.0,0
+59,val/n07873807/val_3070.JPEG,pizza,baseline,pgd_denoise,cauliflower,0.689,0.0002,0
+59,val/n07873807/val_3070.JPEG,pizza,noise_augmented,clean,meat loaf,0.9637,0.0115,0
+59,val/n07873807/val_3070.JPEG,pizza,noise_augmented,gaussian,meat loaf,0.8928,0.0402,0
+59,val/n07873807/val_3070.JPEG,pizza,noise_augmented,fgsm,meat loaf,0.9599,0.0,0
+59,val/n07873807/val_3070.JPEG,pizza,noise_augmented,pgd,meat loaf,1.0,0.0,0
+59,val/n07873807/val_3070.JPEG,pizza,noise_augmented,pgd_denoise,meat loaf,0.9994,0.0,0
+59,val/n07873807/val_3070.JPEG,pizza,adversarial,clean,meat loaf,0.1394,0.0636,0
+59,val/n07873807/val_3070.JPEG,pizza,adversarial,gaussian,meat loaf,0.2411,0.0868,0
+59,val/n07873807/val_3070.JPEG,pizza,adversarial,fgsm,birdhouse,0.0568,0.0028,0
+59,val/n07873807/val_3070.JPEG,pizza,adversarial,pgd,birdhouse,0.0905,0.001,0
+59,val/n07873807/val_3070.JPEG,pizza,adversarial,pgd_denoise,birdhouse,0.067,0.0015,0
+60,val/n09332890/val_9730.JPEG,lakeside,baseline,clean,fountain,0.8233,0.0359,0
+60,val/n09332890/val_9730.JPEG,lakeside,baseline,gaussian,brass,0.6289,0.0059,0
+60,val/n09332890/val_9730.JPEG,lakeside,baseline,fgsm,fountain,0.9999,0.0,0
+60,val/n09332890/val_9730.JPEG,lakeside,baseline,pgd,fountain,1.0,0.0,0
+60,val/n09332890/val_9730.JPEG,lakeside,baseline,pgd_denoise,fountain,0.7403,0.0642,0
+60,val/n09332890/val_9730.JPEG,lakeside,noise_augmented,clean,American alligator,0.4202,0.3106,0
+60,val/n09332890/val_9730.JPEG,lakeside,noise_augmented,gaussian,lakeside,0.3731,0.3731,1
+60,val/n09332890/val_9730.JPEG,lakeside,noise_augmented,fgsm,bannister,0.5709,0.0,0
+60,val/n09332890/val_9730.JPEG,lakeside,noise_augmented,pgd,steel arch bridge,1.0,0.0,0
+60,val/n09332890/val_9730.JPEG,lakeside,noise_augmented,pgd_denoise,American alligator,0.2756,0.0445,0
+60,val/n09332890/val_9730.JPEG,lakeside,adversarial,clean,brass,0.1415,0.0391,0
+60,val/n09332890/val_9730.JPEG,lakeside,adversarial,gaussian,brass,0.1987,0.0293,0
+60,val/n09332890/val_9730.JPEG,lakeside,adversarial,fgsm,brass,0.2483,0.0083,0
+60,val/n09332890/val_9730.JPEG,lakeside,adversarial,pgd,brass,0.2651,0.0049,0
+60,val/n09332890/val_9730.JPEG,lakeside,adversarial,pgd_denoise,brass,0.162,0.0049,0
