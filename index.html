@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noise Robustness Demo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* VOICE work: a lab bench demo for a class, clear and exact
+   IDEA an eye-chart test card: one specimen, a dial of noise, three readers' verdicts
+   PICTURE the live noisy image, large, exactly the pixels the models receive
+   COLOUR white / black, one mint field for the specimen panel, red only for a miss
+   TYPE Space Grotesk 700 + Inter
+   LAYOUT laptop: mint panel (image + dial) left, verdict rows right; phone: title, image, dial, verdicts */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0b0b);--ink:light-dark(#0b0b0b,#f2f2f2);--mute:light-dark(#5c5c5c,#a3a3a3);--line:light-dark(#e3e3e3,#262626);--mint:light-dark(#b8f5d0,#123d28);--mintink:light-dark(#0b0b0b,#b8f5d0);--ok:light-dark(#0f7a43,#6ee7a6);--bad:light-dark(#d1242f,#ff6b6b);--bar:light-dark(#0b0b0b,#f2f2f2);--card:light-dark(#fafafa,#141414)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(30px,4.2vw,46px)}
+h2{font-size:24px}
+.band{padding:clamp(24px,3.5vw,48px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{color:var(--mute);max-width:68ch;margin:10px 0 0}
+.picker{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:18px 0 6px}
+.picker button{flex:none;scroll-snap-align:start;width:92px;border:2px solid transparent;background:none;padding:0;border-radius:10px;cursor:pointer;color:var(--ink);font:500 13px/1.3 Inter,sans-serif;text-align:center}
+.picker img{display:block;width:88px;height:88px;border-radius:8px;image-rendering:pixelated}
+.picker span{display:block;padding:4px 2px 6px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.picker button[aria-pressed=true]{border-color:var(--ink)}
+.picker button:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--ok);outline-offset:2px}
+.main{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(18px,3vw,40px);align-items:start;margin-top:14px}
+.spec{background:var(--mint);color:var(--mintink);border-radius:16px;padding:clamp(16px,2.4vw,28px)}
+.spec h2{margin-bottom:4px}
+.truth{margin:0 0 14px;font-weight:500}
+.view{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.42fr);gap:12px;align-items:end}
+canvas{width:100%;aspect-ratio:1;display:block;border-radius:10px;image-rendering:pixelated;background:#000}
+.cap{font-size:13px;margin-top:4px}
+.dial{margin-top:18px}
+.dial label{display:flex;justify-content:space-between;align-items:baseline;font-weight:600}
+.dial output{font:700 28px/1 "Space Grotesk",sans-serif;white-space:nowrap}
+input[type=range]{width:100%;height:44px;margin:4px 0;accent-color:var(--mintink);cursor:pointer;background:transparent}
+.presets{display:flex;flex-wrap:wrap;gap:8px}
+.presets button,.go{min-height:44px;border-radius:10px;font:600 15px Inter,sans-serif;cursor:pointer;padding:0 14px}
+.presets button{border:1.5px solid currentColor;background:transparent;color:inherit}
+.presets button[aria-pressed=true]{background:var(--mintink);color:var(--mint)}
+.go{width:100%;margin-top:16px;border:0;background:var(--mintink);color:var(--mint);font-size:17px}
+.dial .auto{display:flex;justify-content:flex-start;align-items:center;gap:8px;font-weight:500;margin-top:10px;font-size:15px;cursor:pointer}
+.auto input{width:20px;height:20px;accent-color:var(--mintink)}
+.verdicts{display:grid;gap:14px}
+.model{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:var(--card);transition:opacity .2s}
+.model.stale{opacity:.45}
+.mhead{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;align-items:baseline}
+.mname{font:700 18px "Space Grotesk",sans-serif}
+.mnote{font-size:13px;color:var(--mute)}
+.call{display:flex;align-items:center;gap:10px;margin:8px 0 10px;font:700 clamp(20px,2.4vw,26px)/1.15 "Space Grotesk",sans-serif}
+.mark{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:18px}
+.ok .mark{background:var(--ok)}
+.bad .mark{background:var(--bad)}
+.ok .call{color:var(--ok)}
+.bad .call{color:var(--bad)}
+.conf{font:500 15px Inter,sans-serif;color:var(--mute);white-space:nowrap}
+.rows{display:grid;gap:5px}
+.row{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) 3.4em;gap:8px;align-items:center;font-size:14px}
+.row .n{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.row .t{height:10px;background:var(--line);border-radius:5px;overflow:hidden}
+.row .t i{display:block;height:100%;background:var(--bar);border-radius:5px;transition:width .35s ease}
+.row.true .n{font-weight:700}
+.row.true .t i{background:var(--ok)}
+.row .v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.strip{margin-top:12px}
+.strip .lab{font-size:13px;color:var(--mute);display:flex;justify-content:space-between}
+.cells{position:relative;display:grid;grid-template-columns:repeat(61,minmax(0,1fr));gap:1px;height:14px;margin-top:4px}
+.cells b{background:var(--bad);opacity:.8}
+.cells b.y{background:var(--ok)}
+.cells .cur{position:absolute;top:-4px;bottom:-4px;width:3px;background:var(--ink);border-radius:2px;transform:translateX(-50%)}
+.wait{border:1.5px dashed var(--line);border-radius:14px;padding:28px 18px;text-align:center;color:var(--mute)}
+.curve{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(18px,3vw,40px);align-items:center;border-top:1px solid var(--line)}
+.fig{position:relative;min-height:300px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:13px Inter,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;margin-top:10px}
+.legend i{display:inline-block;width:18px;height:3px;vertical-align:middle;margin-right:6px}
+.fine{font-size:14px;color:var(--mute);max-width:70ch}
+.spec{position:sticky;top:12px}
+@media(max-width:860px){.spec{position:static}.main,.curve{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.view{grid-template-columns:minmax(0,1fr)}.view .small{display:none}.row{grid-template-columns:minmax(0,7em) minmax(0,1fr) 3.2em}}
+@media(prefers-reduced-motion:reduce){.row .t i,.model{transition:none}}
+</style>
+</head>
+<body>
+<header class="band wrap" style="padding-bottom:0">
+  <h1>How much noise does it take to fool a ResNet-50?</h1>
+  <p class="lede">Pick a held-out Tiny ImageNet image, dial in Gaussian noise, and run it through three trained models: the plain baseline, one trained with noise augmentation, and one adversarially trained.</p>
+  <nav class="picker" id="picker" aria-label="Test images"><span style="color:var(--mute)">Loading images…</span></nav>
+</header>
+
+<main class="band wrap" style="padding-top:8px">
+  <div class="main">
+    <section class="spec" aria-label="Input image">
+      <h2 id="name">Loading…</h2>
+      <p class="truth" id="truth"></p>
+      <div class="view">
+        <div><canvas id="cv" width="224" height="224" aria-label="Image as the models see it"></canvas><div class="cap">What the models receive (and what you see)</div></div>
+        <div class="small"><canvas id="cv0" width="224" height="224" aria-label="Clean image"></canvas><div class="cap">Clean original</div></div>
+      </div>
+      <div class="dial">
+        <label for="sigma">Noise level σ <output id="sv">0.00</output></label>
+        <input id="sigma" type="range" min="0" max="60" step="1" value="0">
+        <div class="presets" id="presets"></div>
+        <button class="go" id="go" type="button">Run all three models</button>
+        <label class="auto" for="live"><input id="live" type="checkbox"> Re-run automatically as I move the slider</label>
+      </div>
+    </section>
+    <section class="verdicts" id="verdicts" aria-live="polite">
+      <div class="wait">Set the noise level, then press <b>Run all three models</b>.</div>
+    </section>
+  </div>
+</main>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap curve" style="padding-top:28px">
+    <div>
+      <h2>Noise training buys robustness the baseline lacks</h2>
+      <p class="fine" id="curvenote">Top-1 accuracy against σ on the full candidate pool.</p>
+      <div class="legend" id="legend"></div>
+    </div>
+    <div class="fig"><svg id="chart" role="img" aria-label="Accuracy versus noise level for the three models"></svg></div>
+  </div>
+  <div class="wrap">
+    <p class="fine" style="margin-top:22px">How this works: every prediction on this page was produced by the trained Keras models from the project, run on a GPU on exactly the pixels shown (clean image + σ × a fixed noise pattern, clipped to [0, 1]), for each σ from 0 to 0.60 in steps of 0.01. The page replays those outputs, so it runs instantly on any phone or laptop. The 10 images were chosen from a pool of 400 validation images (2 per class) as ones where the baseline is right on the clean image and a defended model stays right after the baseline breaks; the curve above shows how often that happens across the whole pool.</p>
+  </div>
+</section>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const COLORS = {baseline:'var(--ink)', noise_augmented:'var(--ok)', adversarial:'#7c7cff'};
+const NOTES = {baseline:'Standard fine-tuning', noise_augmented:'Trained with Gaussian noise σ=0.10', adversarial:'PGD adversarial training (v3)'};
+let D, cur = 0, si = 0, ran = null, pix = [];
+
+function loadImg(src){return new Promise((res, rej) => {const im = new Image(); im.onload = () => res(im); im.onerror = rej; im.src = src;});}
+function pixels(im){const c = document.createElement('canvas'); c.width = c.height = 224; const x = c.getContext('2d', {willReadFrequently:true}); x.drawImage(im, 0, 0); return x.getImageData(0, 0, 224, 224).data;}
+
+function paint(){
+  const p = pix[cur]; if(!p) return;
+  const s = D.sigmas[si], k = s / D.z_scale, out = new ImageData(224, 224), o = out.data;
+  for(let i = 0; i < o.length; i += 4){
+    for(let c = 0; c < 3; c++){const v = p.clean[i+c] + 255 * k * (p.noise[i+c] - 128); o[i+c] = v < 0 ? 0 : v > 255 ? 255 : v;}
+    o[i+3] = 255;
+  }
+  $('cv').getContext('2d').putImageData(out, 0, 0);
+  $('sv').textContent = s.toFixed(2);
+  for(const b of $('presets').children) b.setAttribute('aria-pressed', +b.dataset.s === si);
+}
+
+function showImage(n){
+  cur = n; ran = null;
+  const im = D.images[n];
+  $('name').textContent = 'Image ' + im.id + ' of ' + D.images.length;
+  $('truth').textContent = 'True class: ' + im.true_name;
+  for(const b of $('picker').children) b.setAttribute('aria-pressed', +b.dataset.i === n);
+  const c0 = $('cv0').getContext('2d'); c0.drawImage(pix[n].img, 0, 0);
+  paint(); live() ? run() : renderVerdicts();
+}
+
+function live(){return $('live').checked;}
+
+function run(){ran = si; renderVerdicts();}
+
+function renderVerdicts(){
+  const im = D.images[cur];
+  if(ran === null){$('verdicts').innerHTML = '<div class="wait">Set the noise level, then press <b>Run all three models</b>.</div>'; return;}
+  const stale = ran !== si;
+  $('verdicts').innerHTML = D.models.map(m => {
+    const top = im.preds[m.key][ran], ok = top[0][0] === im.true;
+    const rows = top.slice(0, 5).map(([c, p]) =>
+      `<div class="row${c === im.true ? ' true' : ''}"><span class="n">${esc(D.class_names[c])}</span><span class="t"><i style="width:${(p*100).toFixed(1)}%"></i></span><span class="v">${(p*100).toFixed(1)}%</span></div>`).join('');
+    const tp = (im.preds[m.key][ran].find(([c]) => c === im.true) || [0, null])[1];
+    const cells = im.preds[m.key].map((t, i) => `<b class="${t[0][0] === im.true ? 'y' : ''}" title="σ=${D.sigmas[i].toFixed(2)}"></b>`).join('');
+    const pos = (ran + .5) / D.sigmas.length * 100;
+    return `<article class="model ${ok ? 'ok' : 'bad'}${stale ? ' stale' : ''}">
+      <div class="mhead"><span class="mname">${esc(m.label)}</span><span class="mnote">${esc(NOTES[m.key] || '')}</span></div>
+      <div class="call"><span class="mark" aria-hidden="true">${ok ? '✓' : '✗'}</span><span>${ok ? 'Correct' : 'Fooled'}: ${esc(D.class_names[top[0][0]])}</span><span class="conf">${(top[0][1]*100).toFixed(1)}%</span></div>
+      <div class="rows">${rows}</div>
+      ${!ok ? `<div class="mnote" style="margin-top:6px">True class “${esc(im.true_name)}” ${tp === null ? 'is not in its top 5' : 'gets ' + (tp*100).toFixed(1) + '%'}.</div>` : ''}
+      <div class="strip"><div class="lab"><span>Right (green) or wrong (red) at each σ, 0 → 0.60</span><span>σ=${D.sigmas[ran].toFixed(2)}</span></div>
+      <div class="cells">${cells}<span class="cur" style="left:${pos}%"></span></div></div>
+    </article>`;
+  }).join('') + (stale ? '<div class="mnote">Noise changed since the last run: press Run to classify the new image.</div>' : '');
+}
+
+function setSigma(i){si = i; $('sigma').value = i; paint(); live() ? run() : renderVerdicts();}
+
+function drawChart(){
+  const s = $('chart'), W = s.clientWidth, H = s.clientHeight; if(!W || !D) return;
+  const L = 44, R = 20, T = 14, B = 36, xs = D.sigmas, xmax = xs[xs.length-1];
+  const X = v => L + v / xmax * (W - L - R), Y = v => T + (1 - v) * (H - T - B);
+  let g = '';
+  for(let v = 0; v <= 1.001; v += .2) g += `<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${L-8}" y="${Y(v)+4}" text-anchor="end">${Math.round(v*100)}%</text>`;
+  const step = W < 520 ? .2 : .1;
+  for(let v = 0; v <= xmax + 1e-9; v += step) g += `<text x="${X(v)}" y="${H-B+20}" text-anchor="middle">${v.toFixed(1)}</text>`;
+  g += `<text x="${W-R}" y="${H-4}" text-anchor="end">noise σ</text>`;
+  g += `<line x1="${X(D.sigmas[si])}" x2="${X(D.sigmas[si])}" y1="${T}" y2="${H-B}" stroke="var(--ink)" stroke-dasharray="3 4"/>`;
+  D.models.forEach(m => {
+    const a = D.pool_accuracy[m.key];
+    g += `<polyline fill="none" stroke="${COLORS[m.key]}" stroke-width="${m.key === 'baseline' ? 2 : 3}" points="${a.map((v, i) => X(xs[i]).toFixed(1) + ',' + Y(v).toFixed(1)).join(' ')}"/>`;
+  });
+  s.innerHTML = g;
+}
+
+async function boot(){
+  const r = await fetch('data/demo.json'); D = await r.json();
+  $('picker').innerHTML = D.images.map((im, i) => `<button type="button" data-i="${i}" aria-pressed="false"><img src="${esc(im.clean)}" alt=""><span>${esc(im.true_name)}</span></button>`).join('');
+  $('presets').innerHTML = [0, 5, 10, 20, 30, 45].map(i => `<button type="button" data-s="${i}">σ ${D.sigmas[i].toFixed(2)}</button>`).join('');
+  $('legend').innerHTML = D.models.map(m => `<span><i style="background:${COLORS[m.key]}"></i>${esc(m.label)}</span>`).join('');
+  const acc = D.pool_accuracy, f = k => Math.round(acc[k][20]*100) + '%';
+  $('curvenote').textContent = `Top-1 accuracy against σ on all ${D.pool_size} candidate validation images. At σ = 0.20 the baseline keeps ${f('baseline')}, the noise-augmented model ${f('noise_augmented')} and the adversarial model ${f('adversarial')}.`;
+  pix = await Promise.all(D.images.map(async im => {const [a, b] = await Promise.all([loadImg(im.clean), loadImg(im.noise)]); return {img:a, clean:pixels(a), noise:pixels(b)};}));
+  $('picker').addEventListener('click', e => {const b = e.target.closest('button'); if(b) showImage(+b.dataset.i);});
+  $('presets').addEventListener('click', e => {const b = e.target.closest('button'); if(b){setSigma(+b.dataset.s); drawChart();}});
+  $('sigma').addEventListener('input', e => {si = +e.target.value; paint(); live() ? run() : renderVerdicts(); drawChart();});
+  $('go').addEventListener('click', run);
+  $('live').addEventListener('change', () => {if(live()) run();});
+  document.addEventListener('keydown', e => {
+    if(e.target.tagName === 'INPUT') return;
+    if(e.key === 'ArrowRight') showImage((cur + 1) % D.images.length);
+    if(e.key === 'ArrowLeft') showImage((cur + D.images.length - 1) % D.images.length);
+  });
+  const ro = new ResizeObserver(drawChart); ro.observe($('chart'));
+  si = 20; $('sigma').value = si;
+  showImage(0); run(); drawChart();
+}
+boot().catch(err => {$('picker').textContent = 'Could not load the demo data (' + err.message + ').';});
+}
+</script>
+</body>
+</html>
